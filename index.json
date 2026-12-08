@@ -16901,6 +16901,156 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "pre_nuked",
+            "type": "script",
+            "name": "Pre-Nuked",
+            "author": "DellxCell",
+            "version": "1.0",
+            "description": "Survival in the intact neighborhood of Paradox Junction, before the blast, in Survival and Cursed Survival. Install Pre-Nuked Save Identity with it for Save & Quit.",
+            "image": "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/preview.jpg",
+            "files": [
+                {
+                    "name": "images/pre_nuked_card.png",
+                    "size": 682395,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_card.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_intro_01.png",
+                    "size": 6757516,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_01.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_intro_02.png",
+                    "size": 7659954,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_02.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_intro_03.png",
+                    "size": 5819523,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_03.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_intro_04.png",
+                    "size": 7707211,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_04.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_objective_left.png",
+                    "size": 1557588,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_objective_left.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_objective_middle.png",
+                    "size": 1683617,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_objective_middle.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_objective_right.png",
+                    "size": 1602772,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_objective_right.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_save_preview.png",
+                    "size": 454649,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_save_preview.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_save_row.png",
+                    "size": 107228,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_save_row.png"
+                    ]
+                },
+                {
+                    "name": "lua/zm_pre_nuked_intro_post.lua",
+                    "size": 18480,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked_intro_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_pre_nuked_post.lua",
+                    "size": 49065,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked_post.lua"
+                    ]
+                },
+                {
+                    "name": "mod.json",
+                    "size": 235,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_pre_nuked.gsc",
+                    "size": 67809,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_pre_nuked_table.gsc",
+                    "size": 2953,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked_table.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "pre_nuked_stock_save",
+            "type": "script",
+            "name": "Pre-Nuked Save Identity",
+            "author": "DellxCell",
+            "version": "1",
+            "description": "Companion to Pre-Nuked, needed for Save & Quit. Pre-Nuked switches it on and off by itself, so leave it as it is.",
+            "image": "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/preview.jpg",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 190,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_stock_save_mod.json"
+                    ]
+                }
+            ]
         }
     ]
 }
