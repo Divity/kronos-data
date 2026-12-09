@@ -17051,6 +17051,54 @@
                     "urls": [
                         "https://github.com/gauty40/Vega-Menu/releases/download/v1.1/hash_edb725b259cc6284.ogg"
                     ]
+                },
+                {
+                    "name": "Refresh Backgrounds.bat",
+                    "size": 113,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1/Refresh.Backgrounds.bat"
+                    ]
+                },
+                {
+                    "name": "Refresh-MenuBackgrounds.ps1",
+                    "size": 10917,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1/Refresh-MenuBackgrounds.ps1"
+                    ]
+                },
+                {
+                    "name": "backgrounds/Lyra.png",
+                    "size": 3175546,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1/Lyra.png"
+                    ]
+                },
+                {
+                    "name": "backgrounds/Micha.png",
+                    "size": 4160645,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1/Micha.png"
+                    ]
+                },
+                {
+                    "name": "backgrounds/mushroom.png",
+                    "size": 3861239,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1/mushroom.png"
+                    ]
+                },
+                {
+                    "name": "backgrounds/Wesley.png",
+                    "size": 5050430,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1/Wesley.png"
+                    ]
                 }
             ]
         }
