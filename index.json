@@ -16901,6 +16901,33 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "zm_song_replay",
+            "type": "script",
+            "name": "Song Replay",
+            "author": "Sunn",
+            "version": "1.0",
+            "description": "Play the map's song again: once it has ended, the 3 Mr. Peeks headphones can be used again from the next round on.",
+            "image": "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/song-replay-v1.0/preview_song_replay_ashes.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 242,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/song-replay-v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_song_replay.gsc",
+                    "size": 5734,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/song-replay-v1.0/zm_song_replay.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
