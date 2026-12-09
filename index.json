@@ -16901,6 +16901,41 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "zm_carry_over",
+            "type": "script",
+            "name": "Carry Over",
+            "author": "Sunn",
+            "version": "1.0",
+            "description": "Exfil with your gear and start your next Zombies match, on any map, at the same round with your whole loadout. A Player Loadout button shows the save.",
+            "image": "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.0/preview_carry_over.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 544,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_carry_over.gsc",
+                    "size": 57366,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.0/zm_carry_over.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/zm_carry_over_post.lua",
+                    "size": 21345,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.0/zm_carry_over_post.lua"
+                    ]
+                }
+            ]
         }
     ]
 }
