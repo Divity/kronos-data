@@ -3922,16 +3922,16 @@
             "type": "ui",
             "name": "Blood Vials",
             "author": "Omar",
-            "version": "1.51",
+            "version": "1.53",
             "description": "Earn Blood Vials in Zombies and open crates for seasonal guns, blueprints, augments, relics and wonder weapon skins. Gear, attachments and camos unlock by level and challenges.",
             "image": "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.5/mbox_body.png",
             "files": [
                 {
                     "name": "mod.json",
-                    "size": 394,
-                    "hash": "1c334d5e7517f5e5c40100099ace80d285d7eb366386485cc03e965e930ec293",
+                    "size": 414,
+                    "hash": "ad21f79992b998f0556117c99edf7dedd174dea4738f14225bf21f5324059271",
                     "urls": [
-                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.51/mod.json"
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/mod.json"
                     ]
                 },
                 {
@@ -3944,10 +3944,10 @@
                 },
                 {
                     "name": "lua/blood_vials_crew_post.lua",
-                    "size": 15893,
-                    "hash": "af144ebdae625807b23f202a7bae2e606b39c3857a246cd36db1b0d9d2f92188",
+                    "size": 19275,
+                    "hash": "7d4e6540bdf5c29668c1eafa56fc2c38210ef73f9c309e0c22505771ebe0c736",
                     "urls": [
-                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.51/blood_vials_crew_post.lua"
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/blood_vials_crew_post.lua"
                     ]
                 },
                 {
@@ -3960,10 +3960,10 @@
                 },
                 {
                     "name": "lua/blood_vials_post.lua",
-                    "size": 352414,
-                    "hash": "3efdd4d33b049975b5c3ea19afb15c3be0eb1920bd2c804409bfb9f5c28212b8",
+                    "size": 395663,
+                    "hash": "6786cc167c67be87c72444fbe87fc5a22166984960811f40141d23985582fb03",
                     "urls": [
-                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.51/blood_vials_post.lua"
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/blood_vials_post.lua"
                     ]
                 },
                 {
@@ -3976,10 +3976,10 @@
                 },
                 {
                     "name": "scripts/zm_blood_vials.gsc",
-                    "size": 107631,
-                    "hash": "ef788f3a3b90aa127a81914415c18612c86525dd75d9b4c7b27a7110025e2374",
+                    "size": 138707,
+                    "hash": "fc33ccdf22c32c90b3a76b819f74e7eef8eb5c2fe766f82c954e20bdb3f4e32b",
                     "urls": [
-                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.51/zm_blood_vials.gsc"
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/zm_blood_vials.gsc"
                     ]
                 },
                 {
@@ -4668,6 +4668,454 @@
                     "hash": "36fc2d1f7602d14a69e5afb9f94b03b32ffa0b5f2295ffb13d2735c118e403ba",
                     "urls": [
                         "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.5/rbox_shadow.png"
+                    ]
+                },
+                {
+                    "name": "CHANGELOG.md",
+                    "size": 6506,
+                    "hash": "9786e89476e33983dfac4953292e0b6a66b403441880c4c2843b89ca8c7f0a7a",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/CHANGELOG.md"
+                    ]
+                },
+                {
+                    "name": "lua/blood_vials_armory_post.lua",
+                    "size": 6327,
+                    "hash": "a6c4b8eee5464aa5304bd59275369c2ce9e266abcebd053b42cb57ad638ff768",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/blood_vials_armory_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/blood_vials_gum_post.lua",
+                    "size": 5498,
+                    "hash": "e82bf689a349a9bbfd0d1229e53729cdef2a6bc7445b4b531ea4ee9360595de2",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/blood_vials_gum_post.lua"
+                    ]
+                },
+                {
+                    "name": "images/bv_padlock.png",
+                    "size": 439,
+                    "hash": "9939cc98f330fb03a33256358cffde19d66598ea14fb774c8522ddcc17a034d8",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/bv_padlock.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_00.png",
+                    "size": 523659,
+                    "hash": "6873cdd60dbfd64724b113470b55b6a85dac84fa59071d55f4887fe90436b06f",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_00.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_01.png",
+                    "size": 524415,
+                    "hash": "a4923440006cff1d0f6ef0b3af1a873b872b9e1dcf620984d877ab121d0ca2d0",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_01.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_02.png",
+                    "size": 525513,
+                    "hash": "8b693ec60d168d31dbd129e3f283642eae538e8fc8b53749ffe4a63a3883bd65",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_02.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_03.png",
+                    "size": 525006,
+                    "hash": "73a9709cbe8661087bd7aa3eb1c64c9ee0cd22d000e91c18e1e3238fd63efb31",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_03.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_04.png",
+                    "size": 527697,
+                    "hash": "e2df6bd79cbaa99df7923cf4e1c707fcc516ff6967fdc14bb61995b7198b3292",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_04.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_05.png",
+                    "size": 530276,
+                    "hash": "0cd432b565ddc648f4e8b3766d422e8afe6e5a988101f6e843cf42f3537aa0ee",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_05.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_06.png",
+                    "size": 530346,
+                    "hash": "38aea34b1058a938c93e072f43b4035ca7741b4d3748ba6549ffd15ad9f004d2",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_06.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_07.png",
+                    "size": 529461,
+                    "hash": "4a72a8d09fc2fb998fd6a4d10e38065aeae7af4e2d9fc79d50a6b189404e2462",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_07.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_08.png",
+                    "size": 530023,
+                    "hash": "9e8c17fd18ae71425b5425529c6b6bc809ed2792d93a9cd2d2d58f7e69e6abc7",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_08.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_09.png",
+                    "size": 532008,
+                    "hash": "4cceedd5f3a859bf3bb86d72aa8fc8edb57670f67bfdc870159a68e5df6db232",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_09.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_10.png",
+                    "size": 532923,
+                    "hash": "b5d91c3bae00b4d567575defa296cf17a3b0dbc8465ac4b63a923dccf2d277cb",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_10.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_11.png",
+                    "size": 532861,
+                    "hash": "5731b8b92df66b19a9249c4f60659acd94c6e301003ba913867af0ef9b0fcc5d",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_11.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_12.png",
+                    "size": 532840,
+                    "hash": "4df3cab9193503e4a3b77a41bea7ce30c7f0d18eca629f62629441ef68bed9c7",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_12.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_13.png",
+                    "size": 531191,
+                    "hash": "fc5b571abfa772a91eb58574274041e85d5b013b356595eb8d606814e0f2c769",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_13.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_14.png",
+                    "size": 524919,
+                    "hash": "18e2004fcafffb18c3f60dbfc07bee9132018a928d74bf86c51384f3f44363b7",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_14.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_15.png",
+                    "size": 524089,
+                    "hash": "d71aaacfef7cd2784be78f3f9d072541782401d30d816e128e0efad52de34719",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_15.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_16.png",
+                    "size": 523438,
+                    "hash": "fd25882fd4fa94af684dbac067e0b2491105fed6ba7ecbb7dfcc80885f4fbb7a",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_16.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_17.png",
+                    "size": 523092,
+                    "hash": "eeb075f6aa82be0c81cc04d76c1317d53cc73a8bb4371f77ef15c09b17bde979",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_17.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_18.png",
+                    "size": 524363,
+                    "hash": "352bc92b622515adc1deae1ea2e33e843c2a72a3cb067d18420bdeabd6438d63",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_18.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_19.png",
+                    "size": 524672,
+                    "hash": "1a95e27bc7a7452253be1d85080a1febc3f0d8ea15bcddc8eb0e64bd0249c4b7",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_19.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_20.png",
+                    "size": 524508,
+                    "hash": "958f03a366fdedd3806f10172ca284089f8b752962ed2dc0c9b00b4cd6be3bba",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_20.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_21.png",
+                    "size": 524412,
+                    "hash": "1f1bf852a1e583e25b96e443c94428145a5c818439c41fab29c8a5beec958b02",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_21.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_22.png",
+                    "size": 524409,
+                    "hash": "2b037097d320e912167264a297ae22fd4227078910c70e0b8160c2794794f542",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_22.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_23.png",
+                    "size": 524388,
+                    "hash": "32f1bb6a401d96af02a3868abc108e39a6ac054035829650513c7b60f4b7be3a",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_23.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_24.png",
+                    "size": 524385,
+                    "hash": "a6911b90c4074f72499582506bd244f0073551f6c90385b912856c42ddb95c60",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_24.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_25.png",
+                    "size": 524408,
+                    "hash": "6db8db9027c5fb60b8aeb989d24fbe65f26230c39de4785f8871c1fd1dbd1b3b",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_25.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_26.png",
+                    "size": 524412,
+                    "hash": "3e34a7e7c9d1b54755997a577cbaa8f1781dfb8876a52ba7c86ff82debcbb061",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_26.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_27.png",
+                    "size": 524128,
+                    "hash": "ea3ace5be55f65d9d952d866e5d5a300cfaf5cabb4cc767f37f0c41bb5ad472d",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_27.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_28.png",
+                    "size": 523085,
+                    "hash": "deed9d4b2520f10175787d23b5b850148ce868d4207c8479225c0fc669fd9684",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_28.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_29.png",
+                    "size": 522806,
+                    "hash": "0b1ecb30906881f8c85fbf9de9ae1b776b2727e120869b2b685259d2770cf52a",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_29.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_30.png",
+                    "size": 519593,
+                    "hash": "790121476320a466c5bcb928f6f7c9ac7a31b31d9783bb9c73dc37d086326edd",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_30.png"
+                    ]
+                },
+                {
+                    "name": "images/gbox_lid_31.png",
+                    "size": 511769,
+                    "hash": "0096564dfae8ef6eae619f7d8c6f466bcecebb99192a6ae9af8b05b868ff4771",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/gbox_lid_31.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_00.png",
+                    "size": 444451,
+                    "hash": "a4e1e7b0edec7c36a2e251162c973edc8c1f003b50c826fb9105e126e9ab7744",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_00.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_01.png",
+                    "size": 444494,
+                    "hash": "3a4ebff6a9ad7d48c9132fa4c63d44e981e25786c6f066e6ef30ef7f72b8188c",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_01.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_02.png",
+                    "size": 442396,
+                    "hash": "3e09e4c7d18ad972bd4d6664fe979f4ef08e97c8f3444926659314dccfa2d7c3",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_02.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_03.png",
+                    "size": 437214,
+                    "hash": "914617870faa13712128b7ae24293b3d1301b5d787c49401a63a825ad88873ab",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_03.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_04.png",
+                    "size": 433740,
+                    "hash": "658ccdf5bc17d742df27811a219cae34ba78982600094463f39d740aa7bbe76e",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_04.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_05.png",
+                    "size": 530395,
+                    "hash": "6917316095f904e7d21977bcb6a43dd5edd430b21ca62f47f02354ccd2214436",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_05.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_06.png",
+                    "size": 542694,
+                    "hash": "919b30170e82a5cb0dd4164c8710fc35cf430740f2ec6e93f95f99c3c457f25d",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_06.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_07.png",
+                    "size": 551159,
+                    "hash": "e45c17620c6cd620f217d4508fbb44eb1aa99f92c6531e4290089837ac08f443",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_07.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_08.png",
+                    "size": 555047,
+                    "hash": "61562a58668817ed9777026f1291920a151d647919e54ca15f298fd6d61118fa",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_08.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_09.png",
+                    "size": 561240,
+                    "hash": "0f0b6c93d600d4b9f51084c454a95f8169ea396cd65deff2ff5926e352de71a9",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_09.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_10.png",
+                    "size": 513691,
+                    "hash": "7c81c2605933e95b0b1554eb7942e9b2132c50b2b4c1f4f92289901b4eca6859",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_10.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_11.png",
+                    "size": 572455,
+                    "hash": "069db5053cb8bfd0b459fb6a34834af0532356f271666e153bd788327df74907",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_11.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_12.png",
+                    "size": 634122,
+                    "hash": "b533baff0360813e3bc733106d7abe9a15774dad074e1a7114c071a0e369d561",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_12.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_13.png",
+                    "size": 680408,
+                    "hash": "cc06ee1beb03801bcf1aea1f367465230472a92b068c14e8f83c2257a3f31b4a",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_13.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_14.png",
+                    "size": 707509,
+                    "hash": "1594b14afb174951804388f5033c0226cf847189a1942dc8d45b1428d939b6b2",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_14.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_15.png",
+                    "size": 742660,
+                    "hash": "608c7f90bc1dd63cfb9bcd99addbe89183f0d2f6bcad27a355ce6538751f89f5",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_15.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_16.png",
+                    "size": 755901,
+                    "hash": "20ccadaf8a9b74dd4b72ad3e589eab5003d6b8f031f5aabfaf7c8bf0fca3f0e9",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_16.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_17.png",
+                    "size": 763782,
+                    "hash": "d489e07413855dbc52a76aa1b8607b754ed9775543a026c2a1711f502a75e296",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_17.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_18.png",
+                    "size": 756819,
+                    "hash": "eb190e31568609f3a123fbc44ed6dc42d6761f69cf4cef679b4115fd1f9fa0cb",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_18.png"
+                    ]
+                },
+                {
+                    "name": "images/rrel_lid_19.png",
+                    "size": 439179,
+                    "hash": "a6edf22d4870123792160ecc728f0cbac68546efa744220b3f318778a9812432",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/rrel_lid_19.png"
                     ]
                 }
             ]
