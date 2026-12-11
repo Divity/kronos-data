@@ -4671,14 +4671,6 @@
                     ]
                 },
                 {
-                    "name": "CHANGELOG.md",
-                    "size": 6506,
-                    "hash": "9786e89476e33983dfac4953292e0b6a66b403441880c4c2843b89ca8c7f0a7a",
-                    "urls": [
-                        "https://github.com/Veptomsfriend/Blood-Vial-Progression/releases/download/1.53/CHANGELOG.md"
-                    ]
-                },
-                {
                     "name": "lua/blood_vials_armory_post.lua",
                     "size": 6327,
                     "hash": "a6c4b8eee5464aa5304bd59275369c2ce9e266abcebd053b42cb57ad638ff768",
