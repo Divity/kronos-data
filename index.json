@@ -136,80 +136,136 @@
             "type": "script",
             "name": "Cursed Reimagined",
             "author": "MeowRaK",
-            "version": "10.0",
-            "description": "Classic-inspired BO7 Zombies overhaul featuring combined Pack-a-Punch and rarity progression, reworked directional armor protection, classic melee, enemy health scaling, armor damage scaling, Enhanced Full Power, and Wonder Weapon damage buffs. Also adds Relic Rebalance, a new Quick Revive-based revive system, equal-odds Mystery Box and BO3 GobbleGum prices. Supports Cursed, Cursed Survival, and Mister Peeks Mayhem.",
+            "version": "10.5",
+            "description": "Classic-inspired BO7 Zombies overhaul: combined Pack-a-Punch and rarity, reworked armor, classic melee, enemy health scaling, Relic Rebalance, a Quick Revive revive system, equal-odds Mystery Box and BO3 GobbleGum prices. v10.5 adds the classic Wunderfizz roll, Perk Remove (by Kazuto), a new Vulture Aid augment, Mystery Box fixes and Rex Infernus fixes. Supports Cursed, Cursed Survival and Mister Peeks Mayhem.",
             "image": "https://raw.githubusercontent.com/MeowRaK/bo7-cursed-reimagined/main/previewmod.png",
             "files": [
                 {
                     "name": "mod.json",
                     "size": 78,
-                    "hash": "fb4692e0d049cccb13f4858dd430a566d2d50a2d06cb62b0762ca9a2170d54a0",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.0/mod.json"
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/mod.json"
                     ]
                 },
                 {
                     "name": "scripts/zm_cursed_reimagined.gsc",
-                    "size": 164709,
-                    "hash": "63938c8466f6894dc643bb768768835b8f71132273de00ec43e7805ef3c22262",
+                    "size": 178663,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.0/zm_cursed_reimagined.gsc"
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_cursed_reimagined.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_cursed_optional.gsc",
-                    "size": 38963,
-                    "hash": "cb8cb5040e5845932e52abe8ed9d966b72f3996acef2bd0f3a17fb90c8dfadc1",
+                    "size": 60024,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.0/zm_cursed_optional.gsc"
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_cursed_optional.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_relic_rebalance.gsc",
-                    "size": 228129,
-                    "hash": "1f5444b48bd4b311b27b806a36923033850830b15f6e9512eb281878a44ce1a5",
+                    "size": 260079,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.0/zm_relic_rebalance.gsc"
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_relic_rebalance.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_classic_perks_2500.gsc",
-                    "size": 22789,
-                    "hash": "d12f1831a132570e558d05600163f3d5a1bcf26bb584e0075f38eb374e2e6dd4",
+                    "size": 34997,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.0/zm_classic_perks_2500.gsc"
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_classic_perks_2500.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_enhanced_full_power.gsc",
                     "size": 11857,
-                    "hash": "93fa7fc0b4e3879ce8cdb4b9208fda3c2d3fea2d2767bf2d3f86c930ab285311",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.0/zm_enhanced_full_power.gsc"
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_enhanced_full_power.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_no_health_cap.gsc",
                     "size": 15268,
-                    "hash": "0a0883b5a9e32319f95065785983116b5aae81c750579e86cb341de5b4519108",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.0/zm_no_health_cap.gsc"
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_no_health_cap.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_perk_remove.gsc",
+                    "size": 24235,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_perk_remove.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_cursed_rex_fixes.gsc",
+                    "size": 20865,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_cursed_rex_fixes.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_cursed_rex_teleport.gsc",
+                    "size": 1571,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_cursed_rex_teleport.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_boss_blessings_fix.gsc",
+                    "size": 4130,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_boss_blessings_fix.gsc"
                     ]
                 },
                 {
                     "name": "lua/zm_cursed_arsenal_prompt_post.lua",
-                    "size": 6568,
-                    "hash": "b1d5f45cd96986ded28abe7d40652f488c27cbcadb4e5324fb062acbc49a6316",
+                    "size": 9600,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.0/zm_cursed_arsenal_prompt_post.lua"
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_cursed_arsenal_prompt_post.lua"
                     ]
                 },
                 {
                     "name": "lua/relic_rebalance_post.lua",
-                    "size": 59053,
-                    "hash": "32b48979887b231023f6eb15ab6d877ad7bc568e725a6b399541dd9f37352d3b",
+                    "size": 58000,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.0/relic_rebalance_post.lua"
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/relic_rebalance_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_cursed_augments_post.lua",
+                    "size": 4158,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_cursed_augments_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_cursed_perk_remove_prompt_post.lua",
+                    "size": 9692,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_cursed_perk_remove_prompt_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_cursed_rex_coords_post.lua",
+                    "size": 6430,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/MeowRaK/bo7-cursed-reimagined/releases/download/v10.5/zm_cursed_rex_coords_post.lua"
                     ]
                 }
             ]
