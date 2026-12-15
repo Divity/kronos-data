@@ -17553,32 +17553,32 @@
             "type": "script",
             "name": "Carry Over",
             "author": "Sunn",
-            "version": "1.0",
-            "description": "Exfil with your gear and start your next Zombies match, on any map, at the same round with your whole loadout. A Player Loadout button shows the save.",
-            "image": "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.0/preview_carry_over.png",
+            "version": "1.1",
+            "description": "Exfil with your gear and start your next Zombies match, on any map, at the same round with your whole loadout. The Player Loadout button shows the save and lets you choose what to load.",
+            "image": "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.1/preview_carry_over.png",
             "files": [
                 {
                     "name": "mod.json",
-                    "size": 544,
-                    "hash": "1dac705e0fdbe8d0526c6f0fd6c7d3a2b3390adf621563171d09d6a0a2cfa393",
+                    "size": 587,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.0/mod.json"
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.1/mod.json"
                     ]
                 },
                 {
                     "name": "scripts/zm_carry_over.gsc",
-                    "size": 57366,
-                    "hash": "aa3f99db013a594a667243bb990630ee029313864d9944dd8f9d6a5804c076d0",
+                    "size": 74518,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.0/zm_carry_over.gsc"
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.1/zm_carry_over.gsc"
                     ]
                 },
                 {
                     "name": "lua/zm_carry_over_post.lua",
-                    "size": 21345,
-                    "hash": "110c86dcbfac1fc14fd67a5af14aa8e30e54991df99d603aee54367d50f7b5a5",
+                    "size": 33166,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.0/zm_carry_over_post.lua"
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/carry-over-v1.1/zm_carry_over_post.lua"
                     ]
                 }
             ]
