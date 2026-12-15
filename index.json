@@ -17609,6 +17609,49 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "shopping_free",
+            "type": "script",
+            "name": "Shopping Free",
+            "author": "MiyeonSimp",
+            "version": "1.0",
+            "description": "A Shopping Free gobblegum (replaces Quacknarok): everything you buy is free for 60 seconds.",
+            "image": "https://github.com/EasilyUnstpp/shopping-free-mod/releases/download/v1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 82,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/EasilyUnstpp/shopping-free-mod/releases/download/v1/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_shopping_free.gsc",
+                    "size": 21909,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/EasilyUnstpp/shopping-free-mod/releases/download/v1/zm_shopping_free.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/zm_shopping_free_menu_post.lua",
+                    "size": 36837,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/EasilyUnstpp/shopping-free-mod/releases/download/v1/zm_shopping_free_menu_post.lua"
+                    ]
+                },
+                {
+                    "name": "images/zm_shopping_free_icon.png",
+                    "size": 108275,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/EasilyUnstpp/shopping-free-mod/releases/download/v1/zm_shopping_free_icon.png"
+                    ]
+                }
+            ]
         }
     ]
 }
