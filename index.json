@@ -17609,6 +17609,113 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "nuketown_survival",
+            "type": "script",
+            "name": "Nuketown",
+            "author": "DellxCell",
+            "version": "1.2",
+            "description": "Adds Nuketown to Survival and Cursed Survival, including Mr. Peeks Mayhem through relic selection. Trinity Ave is sealed by the truck. All 14 individual perk machines, the Arsenal and Pack-a-Punch drop onto separate random spots. Wunderfizz is disabled. The wooden past-timeline Mystery Box stands at each Nuketown Box spot. Drop HUD and GobbleGums switch on the Confirm Loadout screen.",
+            "image": "https://github.com/DellxCell/Nuketown/releases/download/v1.2/preview.jpg",
+            "files": [
+                {
+                    "name": "images/nd_stopwatch_face.png",
+                    "size": 395009,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nd_stopwatch_face.png"
+                    ]
+                },
+                {
+                    "name": "images/nd_stopwatch_glass.png",
+                    "size": 261100,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nd_stopwatch_glass.png"
+                    ]
+                },
+                {
+                    "name": "images/nd_stopwatch_needle.png",
+                    "size": 13716,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nd_stopwatch_needle.png"
+                    ]
+                },
+                {
+                    "name": "images/nt_loading_screen.png",
+                    "size": 10897732,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_loading_screen.png"
+                    ]
+                },
+                {
+                    "name": "images/nt_objective_left.png",
+                    "size": 1669141,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_objective_left.png"
+                    ]
+                },
+                {
+                    "name": "images/nt_objective_middle.png",
+                    "size": 1813910,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_objective_middle.png"
+                    ]
+                },
+                {
+                    "name": "images/nt_objective_right.png",
+                    "size": 1379921,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_objective_right.png"
+                    ]
+                },
+                {
+                    "name": "lua/zm_nuked_drops_fade_post.lua",
+                    "size": 56831,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops_fade_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_nuked_drops_nuketown_post.lua",
+                    "size": 78021,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops_nuketown_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_nuked_drops_options_post.lua",
+                    "size": 2355,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops_options_post.lua"
+                    ]
+                },
+                {
+                    "name": "mod.json",
+                    "size": 485,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_nuked_drops.gsc",
+                    "size": 126439,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
