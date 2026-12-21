@@ -18178,6 +18178,41 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "rex_survival",
+            "type": "script",
+            "name": "Rex Infernus Survival",
+            "author": "n1c0la597",
+            "version": "1.0",
+            "description": "Survive endless waves in the Rex Infernus arena. Take on elite enemies, upgrade your gear and choose between timed extraction and a 100,000-essence escape.",
+            "image": "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 303,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/rex_survival.gsc",
+                    "size": 41620,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/rex_survival.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/zm_rex_survival_post.lua",
+                    "size": 10227,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/zm_rex_survival_post.lua"
+                    ]
+                }
+            ]
         }
     ]
 }
