@@ -18178,6 +18178,41 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "zm_wingsuit_parkour",
+            "type": "script",
+            "name": "Wingsuit + Parkour",
+            "author": "Sunn",
+            "version": "1.0",
+            "description": "A wingsuit in Zombies: in the air, press jump to open it and crouch to close it. Landing with it open doesn't hurt. On Ashes of the Damned and Rex Infernus, a parkour race starts at its object: fly through every checkpoint, pick up Mr. Peeks to stop the clock, and beat your own times. A course editor is included, switched off by default (guide: github.com/Sunnard99/bo7-zombies-mods).",
+            "image": "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/wingsuit-parkour-v1.0/preview_wingsuit_parkour.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 490,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/wingsuit-parkour-v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_wingsuit_parkour.gsc",
+                    "size": 120071,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/wingsuit-parkour-v1.0/zm_wingsuit_parkour.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/zm_wingsuit_parkour_post.lua",
+                    "size": 8978,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/wingsuit-parkour-v1.0/zm_wingsuit_parkour_post.lua"
+                    ]
+                }
+            ]
         }
     ]
 }
