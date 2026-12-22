@@ -5939,41 +5939,6 @@
             ]
         },
         {
-            "id": "cne",
-            "type": "script",
-            "name": "Cause And Effect",
-            "author": "LogisticalReaper (BO7 port by Fuzion28)",
-            "version": "0.4.1",
-            "description": "BO7 port of the BO3 mod by LogisticalReaper: every round a random cause is paired with a random effect. Pick the rules on the options screen at the start of the match.",
-            "image": "https://github.com/Fuzion28/cause-and-effect/releases/download/v0.4.1/preview.png",
-            "files": [
-                {
-                    "name": "mod.json",
-                    "size": 116,
-                    "hash": "3923076bfeffc2b50da28035e87452f87604353b4040d820466c7770ad041723",
-                    "urls": [
-                        "https://github.com/Fuzion28/cause-and-effect/releases/download/v0.4.1/mod.json"
-                    ]
-                },
-                {
-                    "name": "lua/cne_post.lua",
-                    "size": 12169,
-                    "hash": "b7a0475922801c606b9e0ae35246ae1c6bf2f6fa3253b4e5a5111db9a422c116",
-                    "urls": [
-                        "https://github.com/Fuzion28/cause-and-effect/releases/download/v0.4.1/cne_post.lua"
-                    ]
-                },
-                {
-                    "name": "scripts/zm_cne.gsc",
-                    "size": 62781,
-                    "hash": "88511a040afd0f7b74354333a68d67a5738da676b36138d9eed2009b8ea614fb",
-                    "urls": [
-                        "https://github.com/Fuzion28/cause-and-effect/releases/download/v0.4.1/zm_cne.gsc"
-                    ]
-                }
-            ]
-        },
-        {
             "id": "blackwing_menu",
             "type": "ui",
             "name": "Blackwing Station Menu",
