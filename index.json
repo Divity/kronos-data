@@ -28983,14 +28983,6 @@
           ]
         },
         {
-          "name": "lua/blackwing_bo3weapons_tab_post.lua",
-          "size": 6298,
-          "hash": "a2fc92ce661c6e7a116bcd2883ec90d569e0679b8c0d1ae940894c3a70d87d00",
-          "urls": [
-            "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/v3.2b/blackwing_bo3weapons_tab_post.lua"
-          ]
-        },
-        {
           "name": "lua/blackwing_cursed_holocrons_post.lua",
           "size": 70730,
           "hash": "81679677591dfa75a0a5dab3e15076dc2fa1bfea97084b7e4d4b86a7ace0c947",
