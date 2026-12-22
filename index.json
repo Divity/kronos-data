@@ -29112,8 +29112,8 @@
         },
         {
           "name": "lua/blackwing_operators_post.lua",
-          "size": 151293,
-          "hash": "eecc47c0f718d833f69a3c0f4109b2651da2c3bd2ab6f38e3bd60968ba36178b",
+          "size": 156161,
+          "hash": "a44f34a17be364e98889ac573388147ecbe9fc0f23d9f3193b88de3c6b7fc82a",
           "urls": [
             "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/v3.2c/blackwing_operators_post.lua"
           ]
