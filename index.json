@@ -5944,7 +5944,7 @@
             "name": "Cause And Effect",
             "author": "LogisticalReaper (BO7 port by Fuzion28)",
             "version": "0.4.1",
-            "description": "BO7 port of the BO3 mod by LogisticalReaper, with permission: every round a random cause is paired with a random effect. Pick the rules on the options screen at the start of the match.",
+            "description": "BO7 port of the BO3 mod by LogisticalReaper: every round a random cause is paired with a random effect. Pick the rules on the options screen at the start of the match.",
             "image": "https://github.com/Fuzion28/cause-and-effect/releases/download/v0.4.1/preview.png",
             "files": [
                 {
