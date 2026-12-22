@@ -18185,7 +18185,7 @@
             "name": "Wingsuit + Parkour",
             "author": "Sunn",
             "version": "1.0",
-            "description": "A wingsuit in Zombies: in the air, press jump to open it and crouch to close it. Landing with it open doesn't hurt. On Ashes of the Damned and Rex Infernus, a parkour race starts at its object: fly through every checkpoint, pick up Mr. Peeks to stop the clock, and beat your own times. A course editor is included, switched off by default (guide: github.com/Sunnard99/bo7-zombies-mods).",
+            "description": "Adds an Endgame-style wingsuit to Zombies, slightly less powerful. Ashes of the Damned and Rex Infernus each have a parkour race: open up the map, then interact with the green light to start. Checkpoints, timer, personal bests and more! More maps could be added later if I can remove invisible walls on them. Level editor commands are included too: you can enable them at the top of scripts/zm_wingsuit_parkour.gsc.",
             "image": "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/wingsuit-parkour-v1.0/preview_wingsuit_parkour.png",
             "files": [
                 {
