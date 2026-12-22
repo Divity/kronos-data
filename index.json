@@ -18178,6 +18178,57 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "zm_map_menu",
+            "type": "ui",
+            "name": "Map Menu",
+            "author": "Sunn",
+            "version": "1.0",
+            "description": "Sets up your match on a single page, with a picture for every map. Customize the display and the match, play music with the built-in player, and choose from many modes, including Rogue Run: The Haunting and Zombie Battle on all maps. Thanks to Gauty for the help with the direct start and the music: check out the Vega Menu mod for another super cool menu!",
+            "image": "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/preview_map_menu.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 498,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_map_menu_post.lua",
+                    "size": 112816,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/zm_map_menu_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/titles.lua",
+                    "size": 1278,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/titles.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_map_menu.gsc",
+                    "size": 2631,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/zm_map_menu.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_map_menu_rex.gsc",
+                    "size": 1358,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/zm_map_menu_rex.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
