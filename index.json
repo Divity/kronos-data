@@ -18642,32 +18642,32 @@
             "type": "script",
             "name": "Rex Infernus Survival",
             "author": "n1c0la597",
-            "version": "1.0",
-            "description": "Survive endless waves in the Rex Infernus arena. Take on elite enemies, upgrade your gear and choose between timed extraction and a 100,000-essence escape.",
-            "image": "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/preview.png",
+            "version": "1.1.0",
+            "description": "Fight in the floating ruins of Rex Infernus in Survival or Cursed Survival. Upgrade your weapons, take on elites and choose timed extraction or a 100,000-essence escape.",
+            "image": "https://github.com/n1c0la597/rex-survival/releases/download/v1.1.0/preview.jpg",
             "files": [
                 {
                     "name": "mod.json",
-                    "size": 303,
-                    "hash": "c7cc826bde076c218688040b0c3d60199e2fba60be815ee8262ef4b71c961865",
+                    "size": 319,
+                    "hash": "98904aa05966293d13b1fc234ab02093b8dfd4c55b9680b52d46ffdb8e67ff13",
                     "urls": [
-                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/mod.json"
+                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.1.0/mod.json"
                     ]
                 },
                 {
                     "name": "scripts/rex_survival.gsc",
-                    "size": 41620,
-                    "hash": "845ef6a09d7e1e27d71526eca83daa089a808283848fad943fcae1de0c232e20",
+                    "size": 53581,
+                    "hash": "84128833070f82811a65da4d31dec221d5a5f5e5e4d5d90286106ab379b0b124",
                     "urls": [
-                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/rex_survival.gsc"
+                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.1.0/rex_survival.gsc"
                     ]
                 },
                 {
                     "name": "lua/zm_rex_survival_post.lua",
-                    "size": 10227,
-                    "hash": "8e64e69e2c2eee7223f06735813734bc2560cc4f413ee030106478f779361b44",
+                    "size": 13433,
+                    "hash": "de10fa8a003bf7fd1604943df791d4de30f7bf0b90219289a6ef61d0c1dcaa33",
                     "urls": [
-                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/zm_rex_survival_post.lua"
+                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.1.0/zm_rex_survival_post.lua"
                     ]
                 }
             ]
