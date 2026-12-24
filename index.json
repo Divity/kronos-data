@@ -18952,6 +18952,41 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "classic_radios",
+            "type": "script",
+            "name": "Classic Radios",
+            "author": "lolaso293",
+            "version": "1.0",
+            "description": "Zombies audio logs stay in the map with no prompt and can be replayed as many times as you want, like the radios of the older games.",
+            "image": "https://github.com/lolaso293/classic_radios/releases/download/v1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 236,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/lolaso293/classic_radios/releases/download/v1/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_classic_radios.gsc",
+                    "size": 16982,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/lolaso293/classic_radios/releases/download/v1/zm_classic_radios.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/classic_radios_post.lua",
+                    "size": 3735,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/lolaso293/classic_radios/releases/download/v1/classic_radios_post.lua"
+                    ]
+                }
+            ]
         }
     ]
 }
