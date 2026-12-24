@@ -5975,16 +5975,16 @@
             "type": "ui",
             "name": "Blackwing Station Menu",
             "author": "Blackwing Station",
-            "version": "3.3",
-            "description": "Blackwing Station: Star Wars themed Zombies menu for BO7. Relic Page with 257 relic tiers and 408 relics + 60 Star Wars relic icons (relics count only in Cursed modes), custom perks with a Wunderfizz grid and perk HUD, Star Wars heroes with a lobby showcase, zombie looks, game modes, Battle Pass and relic unlocks, real bot players and zombie teammates. Press F7 (Menu), F8 (Relic Page) or F9 (Battle Pass). The 3D character models, Black Ops 3 weapon models and ported maps come in separate packs that are not part of this Workshop entry; without them you keep BO7's own operators and maps.",
+            "version": "3.4",
+            "description": "Blackwing Station: Star Wars themed Zombies menu for BO7. Relic Page with 257 relic tiers and 408 relics + 60 Star Wars relic icons (relics count only in Cursed modes), custom perks with a Wunderfizz grid and perk HUD, Star Wars heroes (R2-D2 too) with a lobby showcase, zombie looks, game modes, Battle Pass and relic unlocks, real bot players and zombie teammates. Press F7 (Menu), F8 (Relic Page) or F9 (Battle Pass). The 3D character models, Black Ops 3 weapon models and ported maps come in separate packs that are not part of this Workshop entry; without them a hero keeps its name, picture and signature perk, and you keep BO7's own operators and maps.",
             "image": "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/v3.2/preview.png",
             "files": [
                 {
                     "name": "mod.json",
-                    "size": 731,
-                    "hash": "c156dee99b51722b3bee2dc4e8d36223a06676e5e03e02b2c7d76d78911249da",
+                    "size": 798,
+                    "hash": "d2112e44bc4a5f979981e16d1398014ace1ab0c3cfe6d330d6ef92f3d60d6eac",
                     "urls": [
-                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/v3.3/mod.json"
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/v3.4/mod.json"
                     ]
                 },
                 {
@@ -29029,10 +29029,10 @@
                 },
                 {
                     "name": "lua/blackwing_heroes_data_post.lua",
-                    "size": 204636,
-                    "hash": "c24260882cac2e499e7454538dd229e7c862f71d73045015dddbc4a1035342c6",
+                    "size": 204612,
+                    "hash": "b7e483ca4aed00992aba55c1c8c70d36a10b379f15e5fe931a574dce7b56613d",
                     "urls": [
-                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/v3.2b/blackwing_heroes_data_post.lua"
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/v3.4/blackwing_heroes_data_post.lua"
                     ]
                 },
                 {
@@ -29253,10 +29253,10 @@
                 },
                 {
                     "name": "scripts/zm_bwb_core.gsc",
-                    "size": 508013,
-                    "hash": "4015ee725264f6399382a7e31e2f98e490513e158c6bf15735d211872f21c986",
+                    "size": 508634,
+                    "hash": "46a8dcdedfd43bed2a8398c1b10d88f1afc38158a283b64145b80f25b22d99fd",
                     "urls": [
-                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/v3.3/zm_bwb_core.gsc"
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/v3.4/zm_bwb_core.gsc"
                     ]
                 },
                 {
