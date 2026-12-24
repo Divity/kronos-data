@@ -17093,14 +17093,6 @@
                     ]
                 },
                 {
-                    "name": "lua/owc_v_wardens_lair_v1_3_post.lua",
-                    "size": 886,
-                    "hash": "",
-                    "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/owc_v_wardens_lair_v1_3_post.lua"
-                    ]
-                },
-                {
                     "name": "lua/owc_v_yellow_house_owc_post.lua",
                     "size": 853,
                     "hash": "",
@@ -17194,14 +17186,6 @@
                     "hash": "",
                     "urls": [
                         "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/owc_v_rex_owc.gsc"
-                    ]
-                },
-                {
-                    "name": "scripts/owc_v_wardens_lair_v1_3.gsc",
-                    "size": 29888,
-                    "hash": "",
-                    "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/owc_v_wardens_lair_v1_3.gsc"
                     ]
                 },
                 {
