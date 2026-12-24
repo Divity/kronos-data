@@ -5251,16 +5251,24 @@
             "type": "script",
             "name": "Veytharion's Gauntlet",
             "author": "DellxCell",
-            "version": "1.2.1",
+            "version": "1.3",
             "description": "Survival-style arena in Rex Infernus' copy of the Ashes boss arena. Appears in Zombies > Survival.",
-            "image": "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/preview.jpg",
+            "image": "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/preview.jpg",
             "files": [
+                {
+                    "name": "mod.json",
+                    "size": 216,
+                    "hash": "e91e8cd38c3c688ddebbeb8722b3a3af6013af48bb0370b9d03afcca6c932d5f",
+                    "urls": [
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/mod.json"
+                    ]
+                },
                 {
                     "name": "images/rex_arena_intro_1.png",
                     "size": 5289624,
                     "hash": "c5125fae2d254f7ff99bc95c02770af872293b22e9e7c6b32b51fd30246a639f",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_intro_1.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_intro_1.png"
                     ]
                 },
                 {
@@ -5268,7 +5276,7 @@
                     "size": 6058272,
                     "hash": "5751ee1b87fe21ecbcf3db13cdb7c7eceb83cca36cb418d7bcfa21f4ef3a182e",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_intro_2.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_intro_2.png"
                     ]
                 },
                 {
@@ -5276,7 +5284,7 @@
                     "size": 5069467,
                     "hash": "294ba3a5b16cc7891324d9adb4631c1d8e0a76202fc32053ff2c8cf2c33dbf31",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_intro_3.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_intro_3.png"
                     ]
                 },
                 {
@@ -5284,7 +5292,23 @@
                     "size": 5265861,
                     "hash": "a883cd883bb2b7f40defa2ffdeda84a3e9bbc30b3937d9e38ac1c6621cedb748",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_intro_4.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_intro_4.png"
+                    ]
+                },
+                {
+                    "name": "images/rex_arena_save_preview.png",
+                    "size": 366984,
+                    "hash": "1f669dacb832189938920604d30f805afa0cee764223ed46cf67bf490546f827",
+                    "urls": [
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_save_preview.png"
+                    ]
+                },
+                {
+                    "name": "images/rex_arena_save_row.png",
+                    "size": 90523,
+                    "hash": "96e16c164b23a0edca1872562462e9d3f3792cbb009e45dcff69bace8d43367b",
+                    "urls": [
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_save_row.png"
                     ]
                 },
                 {
@@ -5292,31 +5316,23 @@
                     "size": 13169,
                     "hash": "a416ad7e816e56489a873ce59991cf457cedcb976dee24b3a318d607133d7bc4",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_void_talon.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_void_talon.png"
                     ]
                 },
                 {
                     "name": "lua/zm_rex_arena_post.lua",
-                    "size": 152469,
-                    "hash": "f202a79f0b7317daf638da5c6d6b14e342451cfcbe5629222095240b31b5207b",
+                    "size": 168931,
+                    "hash": "2d64b4cc20a818b210131350616bb70289312b29cfc733d5d7faf8a973895e59",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/zm_rex_arena_post.lua"
-                    ]
-                },
-                {
-                    "name": "mod.json",
-                    "size": 218,
-                    "hash": "f6548d31951957eab4a965f3c2d6ec68c6ba81304c06c7e60ae5409da28689ee",
-                    "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/mod.json"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/zm_rex_arena_post.lua"
                     ]
                 },
                 {
                     "name": "scripts/zm_rex_arena.gsc",
-                    "size": 512269,
-                    "hash": "5dbcf015f341dc9ff10193a405d848985dc54ddaa01a702f944cff1c8dd50adc",
+                    "size": 529259,
+                    "hash": "464e09436753404d241b7cfcc3dfb8afa902612c4f34de505d494101a618db0d",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/zm_rex_arena.gsc"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/zm_rex_arena.gsc"
                     ]
                 },
                 {
@@ -5324,7 +5340,7 @@
                     "size": 1293,
                     "hash": "7811dfac7c7d488ff14864d7d7f77ba4bfa7a071c2bbd3cc80608a9025107cf1",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/zm_rex_arena_tyr.gsc"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/zm_rex_arena_tyr.gsc"
                     ]
                 }
             ]
@@ -5334,16 +5350,16 @@
             "type": "script",
             "name": "Blackwater Lake",
             "author": "DellxCell",
-            "version": "1.0",
-            "description": "Survival at the lake, cabin and cliffs of Ashes of the Damned. Appears in Zombies > Survival and Cursed Survival.",
-            "image": "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/preview.jpg",
+            "version": "1.1",
+            "description": "Survival at the lake, cabin and cliffs of Ashes of the Damned. Appears in Zombies > Survival and Cursed Survival, with solo Save & Quit.",
+            "image": "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/preview.jpg",
             "files": [
                 {
                     "name": "images/blackwater_intro_01.png",
                     "size": 8601955,
                     "hash": "0d6873ce1135f4f1712e84c8e7246dbd4c34db9ac1214ce2a4fa53dd48b04ae9",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_01.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_01.png"
                     ]
                 },
                 {
@@ -5351,7 +5367,7 @@
                     "size": 8754692,
                     "hash": "2ec874a99599229272b7b43c175fd256bb5a53a21e8e665dd2d1124b7c4d80ae",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_02.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_02.png"
                     ]
                 },
                 {
@@ -5359,7 +5375,7 @@
                     "size": 8344105,
                     "hash": "1c35e75769952a20f622c52a35544614899eaae4f0e46b353b983ec87975211f",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_03.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_03.png"
                     ]
                 },
                 {
@@ -5367,7 +5383,7 @@
                     "size": 8698528,
                     "hash": "1c6fbe0d5db2fc4c66608909ea355d7745567b292535a95dbc4817577c112cce",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_04.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_04.png"
                     ]
                 },
                 {
@@ -5375,7 +5391,7 @@
                     "size": 8948055,
                     "hash": "58a70070f25dcf394c8b7f4163a9b7e4973e2059c885672f84f56b7abedc1e16",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_05.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_05.png"
                     ]
                 },
                 {
@@ -5383,7 +5399,15 @@
                     "size": 1890717,
                     "hash": "67800a7533169f2898d780620c2e0ad72edf1371a29c61346d620bf033824cc0",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_lake_save.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_lake_save.png"
+                    ]
+                },
+                {
+                    "name": "images/blackwater_lake_save_tile.png",
+                    "size": 916623,
+                    "hash": "1244926d67175978fa1a453c4d1a0320a5dfaeaad8f3a01c908c4c73e50c0513",
+                    "urls": [
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_lake_save_tile.png"
                     ]
                 },
                 {
@@ -5391,31 +5415,31 @@
                     "size": 8091,
                     "hash": "7fa9a4e9e1d2178d1b72348f56616f73b1a48cb7320ea6f85b88e1dd28343882",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_post.lua"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_post.lua"
                     ]
                 },
                 {
                     "name": "lua/zm_blackwater_lake_post.lua",
-                    "size": 36935,
-                    "hash": "1863b499b27303b3bc56a254a6874b4254bd0972c51de36a6d461c2a12341b59",
+                    "size": 55683,
+                    "hash": "8122fab57f5595559f9b4a31bb1faad1af0b43621fc8ee2d7f26cb3df648b882",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/zm_blackwater_lake_post.lua"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake_post.lua"
                     ]
                 },
                 {
                     "name": "mod.json",
-                    "size": 219,
-                    "hash": "e0c0981b14968b3ad45253d18deb5248beb8168c144fd5c6d59962174c87246c",
+                    "size": 242,
+                    "hash": "85a5f8985c543eac458b2daf4884204432664658bd7ce9381ba3ae32f9a6bac6",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/mod.json"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/mod.json"
                     ]
                 },
                 {
                     "name": "scripts/zm_blackwater_lake.gsc",
-                    "size": 197021,
-                    "hash": "a92237617d9d81889ce47a8113fd1297d256876ec0f38e6b558011f4c54a7ab3",
+                    "size": 198115,
+                    "hash": "51750f5e5108abe2aba546835c25f03c68f46b74c1e9c80d9292c7755578ea0f",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/zm_blackwater_lake.gsc"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake.gsc"
                     ]
                 },
                 {
@@ -5423,15 +5447,23 @@
                     "size": 13014,
                     "hash": "6d323d0ec46c6a58363a6eafaf0b430cb13c4d8541af02d6d864c3edb06e5874",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/zm_blackwater_lake_exfil.gsc"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake_exfil.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_blackwater_lake_mayhem.gsc",
-                    "size": 2208,
-                    "hash": "d2bf57ea6998bd28ea8cf0835669976b33a5158102cf7b09b68ac079592ff1a6",
+                    "size": 4685,
+                    "hash": "db115c0139c3c20138292a49392c21237c66b70b59d3cce7433451fc9bc1ff81",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/zm_blackwater_lake_mayhem.gsc"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake_mayhem.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_blackwater_lake_save.gsc",
+                    "size": 10231,
+                    "hash": "af9f3836d4e4e4024bbfa13bc0ba31e0b78b1be79c0d623dc1441e3b65a3d937",
+                    "urls": [
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake_save.gsc"
                     ]
                 }
             ]
@@ -5934,41 +5966,6 @@
                     "hash": "e8440285ce0bd0b8856bc7d07dc0482d4b73bfdf8fc723ce1c4b11795ec50d61",
                     "urls": [
                         "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_split_zm_sat_scarab_br_post.lua"
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "cne",
-            "type": "script",
-            "name": "Cause And Effect",
-            "author": "LogisticalReaper (BO7 port by Fuzion28)",
-            "version": "0.4.1",
-            "description": "BO7 port of the BO3 mod by LogisticalReaper, with permission: every round a random cause is paired with a random effect. Pick the rules on the options screen at the start of the match.",
-            "image": "https://github.com/Fuzion28/cause-and-effect/releases/download/v0.4.1/preview.png",
-            "files": [
-                {
-                    "name": "mod.json",
-                    "size": 116,
-                    "hash": "3923076bfeffc2b50da28035e87452f87604353b4040d820466c7770ad041723",
-                    "urls": [
-                        "https://github.com/Fuzion28/cause-and-effect/releases/download/v0.4.1/mod.json"
-                    ]
-                },
-                {
-                    "name": "lua/cne_post.lua",
-                    "size": 12169,
-                    "hash": "b7a0475922801c606b9e0ae35246ae1c6bf2f6fa3253b4e5a5111db9a422c116",
-                    "urls": [
-                        "https://github.com/Fuzion28/cause-and-effect/releases/download/v0.4.1/cne_post.lua"
-                    ]
-                },
-                {
-                    "name": "scripts/zm_cne.gsc",
-                    "size": 62781,
-                    "hash": "88511a040afd0f7b74354333a68d67a5738da676b36138d9eed2009b8ea614fb",
-                    "urls": [
-                        "https://github.com/Fuzion28/cause-and-effect/releases/download/v0.4.1/zm_cne.gsc"
                     ]
                 }
             ]
@@ -17040,24 +17037,24 @@
             "type": "ui",
             "name": "Vega Menu",
             "author": "Gauty",
-            "version": "1.0",
+            "version": "1.1.1",
             "description": "The Vega mod lets you fully customize the pregame menus by moving widgets, adding custom backgrounds, enabling or disabling widgets, and resizing them. You can also edit the layout of in-game HUDs and use quality-of-life enhancements inspired by the All Around Enhancement mod for BO3, including dropping points, refunding perks, a bank and weapon locker system, cut MP killstreaks and much more. Vega also supports presets released as separate mods that depend on it as a base, allowing much more in-depth menu changes such as a BO2 overhaul. If you discover any bugs or have any feedback feel free to contact me in the Kronos Discord or on Twitter/X @Gauty40",
             "image": "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/preview.png",
             "files": [
                 {
                     "name": "mod.json",
-                    "size": 774,
-                    "hash": "0c05c5ec1d8ffb0178e0f2e03572897dc29451274595ea6c6a9bc000a373614c",
+                    "size": 776,
+                    "hash": "69747c133a56ec91924709dbaed671136aebb6108ddf09f8c4d2479f56776885",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/mod.json"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/mod.json"
                     ]
                 },
                 {
                     "name": "lua/bo7_menu_backgrounds_post.lua",
-                    "size": 692,
-                    "hash": "5261f4da7898af7f34077eb9aae79193d38df20debd7140bef14ba536748b0b9",
+                    "size": 908,
+                    "hash": "5a851ddf2ce83230fc66a01fd4cdbe95b15dd24919960c8834e3c409b7d9dc5b",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/bo7_menu_backgrounds_post.lua"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/bo7_menu_backgrounds_post.lua"
                     ]
                 },
                 {
@@ -17065,111 +17062,223 @@
                     "size": 4366,
                     "hash": "0add23e3274564d035958347c25757335704f0378a3e7f9a5d43c0646f50dad5",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/bo7_vega_presets_post.lua"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/bo7_vega_presets_post.lua"
                     ]
                 },
                 {
                     "name": "lua/bo7_zm_map_select_post.lua",
-                    "size": 24222,
-                    "hash": "9ddb81713bf4454f9b9d79ebe8160a886e1f1d37f4dab903059a63db6d9c1eae",
+                    "size": 26038,
+                    "hash": "3225752a0eb6ae9052a4b24fea00c9b98e4fb1096d3b77399016a30f5fadb5e9",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/bo7_zm_map_select_post.lua"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/bo7_zm_map_select_post.lua"
                     ]
                 },
                 {
                     "name": "lua/bo7_zm_menu_background_post.lua",
-                    "size": 223119,
-                    "hash": "705252baceeff5c1cbda8c1c4266ad8fedbc3489ebd326c06e52f5714ca3877a",
+                    "size": 292455,
+                    "hash": "dbf1b629a74cc82e4b9da7d68505e8ffb8e9acd3d5a65d1a49b1bdc0e35f64e1",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/bo7_zm_menu_background_post.lua"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/bo7_zm_menu_background_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/owc_v_rex_owc_post.lua",
+                    "size": 730,
+                    "hash": "ee067595fb49503a0d8314bca2de544675dc11cac9a2bdd5ac3c113302b3d8bb",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/owc_v_rex_owc_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/owc_v_yellow_house_owc_post.lua",
+                    "size": 853,
+                    "hash": "d644fc617feb79f6a05628ab4bf69bc4d0345c33a3eaac0c09c80f87423896b6",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/owc_v_yellow_house_owc_post.lua"
                     ]
                 },
                 {
                     "name": "lua/vega_coop_hud_post.lua",
-                    "size": 3975,
-                    "hash": "fc8d2858b13ab3bd0e2860c2c672f30a555c6ecb1bc8d500cae41b8283d22cd2",
+                    "size": 5228,
+                    "hash": "f171ff14fd7c1223c948494aa826e19e4256259b3d72f51a215d26bed45028fc",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_coop_hud_post.lua"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_coop_hud_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/vega_cursor_post.lua",
+                    "size": 4161,
+                    "hash": "f94c2ac326f41368c464698589bfb0e280148601e71a62f6811894ff80f8944f",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_cursor_post.lua"
                     ]
                 },
                 {
                     "name": "lua/vega_enhancements_post.lua",
-                    "size": 147118,
-                    "hash": "758a05041232dce61d0296428849c41c926b1667135f3a428fe162b658ad1fb2",
+                    "size": 168616,
+                    "hash": "f9d4f8e9691c183c57adcb31a3f88b575394a2dabe414f3cf80b2289fc32f6e4",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_enhancements_post.lua"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_enhancements_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/vega_equipment_post.lua",
+                    "size": 5970,
+                    "hash": "e40ffeaad4f1069854444cd44ed39f7d4f5c24db86cc79069c04ddf21263962d",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_equipment_post.lua"
                     ]
                 },
                 {
                     "name": "lua/vega_hud_editor_post.lua",
-                    "size": 110412,
-                    "hash": "cdfd01dc16f99c4cb7b2440e57a804e1b95c9dafc17fa2d9199fb72a604b3de7",
+                    "size": 115197,
+                    "hash": "6b3f152e09fd74046d6de267b2af04e559710c273a40e83e66bf55401ff4ec2a",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_hud_editor_post.lua"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_hud_editor_post.lua"
                     ]
                 },
                 {
                     "name": "lua/vega_mods_menu_post.lua",
-                    "size": 22384,
-                    "hash": "0cbb34cbe2b01e529d64c856cd6570e5cd546feb76b1603580e55272b05c546f",
+                    "size": 23221,
+                    "hash": "c09e94f6aa125c4bf12ad2a584d851952bb98a9a74108a8256c5d607e587ac39",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_mods_menu_post.lua"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_mods_menu_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/vega_thunderwall_post.lua",
+                    "size": 26283,
+                    "hash": "750b4261954c3d87fd72db8b566e57ae7eb068e874e09b204497ed6836cee2f0",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_thunderwall_post.lua"
                     ]
                 },
                 {
                     "name": "lua/zm_one_window_post.lua",
-                    "size": 14414,
-                    "hash": "6e25f32a0a7edb3f00acc5326ce102183f33059e99c1e26da55aeb0ef3b53ac8",
+                    "size": 18702,
+                    "hash": "279c478aa7cf631ffc48bce913643b8357479f6caf8b01a1d9457744134ecbfe",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_one_window_post.lua"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_one_window_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_ring_of_fire_augments_post.lua",
+                    "size": 18516,
+                    "hash": "938403bf009a963fb06fc35fd8d82438867bf99bd8478ae41d07c7552195c01a",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_ring_of_fire_augments_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_ring_of_fire_menu_post.lua",
+                    "size": 9392,
+                    "hash": "fb2bc7407dbfcc3e8015f5cb5b0f92b782c017c658e7b0b0dc3b014eb0824156",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_ring_of_fire_menu_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/owc_v_rex_owc.gsc",
+                    "size": 8486,
+                    "hash": "61cd006f7b006e989dc2f5641c11d482dbc508fdff735294f4ed055aae6b94f5",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/owc_v_rex_owc.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/owc_v_yellow_house_owc.gsc",
+                    "size": 12472,
+                    "hash": "4685008807cd180855c7d458ee319791275b792fe8495e7e25d2c7b4b3389d25",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/owc_v_yellow_house_owc.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_one_window.gsc",
-                    "size": 65966,
-                    "hash": "aa9eec3d66cd15ec6a329436426a6c47f3fc0f2bbb2fc86a0210ab559a618e5b",
+                    "size": 275920,
+                    "hash": "8d929bb1a83d6dd5d81547948f81d9e776791435b0c6630b6d5f3056366d17b8",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_one_window.gsc"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_one_window.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_one_window_arena.gsc",
-                    "size": 2734,
-                    "hash": "101b703597cf8e9aa53681173d7485fdccd1a13155153bdc691151a3f9fbd6e5",
+                    "size": 93204,
+                    "hash": "7925c3a047346619767634756dfa7fbb553a7b63872aa7dab265fe6d3fe898cb",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_one_window_arena.gsc"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_one_window_arena.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_rampage_toggle.gsc",
-                    "size": 3612,
-                    "hash": "d2316b8f4cb271f6a0672bc1053a4ad87a28ea81074ab53f764bb3b53c0620f8",
+                    "size": 4189,
+                    "hash": "cada35479738d90dd977a24f50da9e0d63fea30e5eda1b185b0346d11e4f7732",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_rampage_toggle.gsc"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_rampage_toggle.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_ring_of_fire.gsc",
+                    "size": 49612,
+                    "hash": "48a0139e1c7f13d96edf0ed2bdd463d4ecd7df3ae00af4db322fa9ac3775b604",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_ring_of_fire.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_vega_enhancements.gsc",
-                    "size": 132791,
-                    "hash": "125ceeb78aca044634517147c57c96c461f672e54305243888cb7309868bc07b",
+                    "size": 168056,
+                    "hash": "9ba1f53aab526fa34fe519a49acd0eb9694777b74a8379f473802e35092c9524",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_vega_enhancements.gsc"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_vega_enhancements.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_vega_equipment.gsc",
+                    "size": 8721,
+                    "hash": "8db765eb49ce051f117355be66f980d437a85428c88c1712d3d58833723dc085",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_vega_equipment.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_vega_mutations.gsc",
-                    "size": 11758,
-                    "hash": "a49670c94b390ae2247290a70243c9c8d740c0e4d55a654d0d7e713597d5133c",
+                    "size": 22315,
+                    "hash": "15d1e2faa59f39e3aeba4d116b2d53d0db2aea19922ae4bc9b771c5e748187a3",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_vega_mutations.gsc"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_vega_mutations.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_vega_storage.gsc",
-                    "size": 13779,
-                    "hash": "a06ba310aa116bec75ff2b33e30fdfc70b471a3a1f12d0d0c5901e12cce748bd",
+                    "size": 15959,
+                    "hash": "3c9ba493ee7d0460ed40fb2abebb8b77696edc3d1d30d78884ca425f97b53496",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_vega_storage.gsc"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_vega_storage.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_vega_thunderwall.gsc",
+                    "size": 19545,
+                    "hash": "576e382888efacebe7a015dd8951cbf2b1f87205538e801d4e19ff37c51a8359",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/zm_vega_thunderwall.gsc"
+                    ]
+                },
+                {
+                    "name": "images/gcp_bg_christmas_0001.png",
+                    "size": 356944,
+                    "hash": "0161dfda068971e50fbc8c36c1bccc50a112a6e3ed00f00f96c7ad12acb822cd",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/gcp_bg_christmas_0001.png"
+                    ]
+                },
+                {
+                    "name": "images/gcp_bg_gcp_bg_pug_0001_0001.png",
+                    "size": 1888092,
+                    "hash": "909354cebbbf9df79ec9ccd60c23f7feea6e56a6bde39f4d505ea5c25349befb",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/gcp_bg_gcp_bg_pug_0001_0001.png"
                     ]
                 },
                 {
@@ -17177,7 +17286,7 @@
                     "size": 3175546,
                     "hash": "390faca2bdc9210d7f75f24101fd61b9c4644e854ee51d7c9f7fbf8629395fbc",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_bg_lyra_0001.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/gcp_bg_lyra_0001.png"
                     ]
                 },
                 {
@@ -17185,7 +17294,7 @@
                     "size": 4160645,
                     "hash": "896a79453a984543ca6693099096d2784244ffd57629ae11c20941a54daadf20",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_bg_micha_0001.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/gcp_bg_micha_0001.png"
                     ]
                 },
                 {
@@ -17193,7 +17302,7 @@
                     "size": 6328755,
                     "hash": "b04431b0f7dd74377718328113fd9477ce4cc98bd0b25fb0b8a33e3efc338a53",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_bg_mushroom_0001.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/gcp_bg_mushroom_0001.png"
                     ]
                 },
                 {
@@ -17201,7 +17310,7 @@
                     "size": 5062180,
                     "hash": "f4177d8649a26b5f1562379e994dcad16f57ae4affa9d4f469dc91645199a2eb",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_bg_wesley_0001.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/gcp_bg_wesley_0001.png"
                     ]
                 },
                 {
@@ -17209,7 +17318,7 @@
                     "size": 467878,
                     "hash": "a472c9fd9c18804842f7699b3e397bc6d92243f86b364f66041f8358c1761207",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_map_kronos_zombies.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/gcp_map_kronos_zombies.png"
                     ]
                 },
                 {
@@ -17217,7 +17326,7 @@
                     "size": 126,
                     "hash": "ef36b6025c3548a5d035b22d93a15d7ff5ea4e04352ef5f89bd717c7c7862e91",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_solid_white.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/gcp_solid_white.png"
                     ]
                 },
                 {
@@ -17225,7 +17334,55 @@
                     "size": 26746,
                     "hash": "efd7807d7495b98c1b580945044601fb2b811535cc90e8ead3b8a9f389b524ad",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/mcbutton.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/mcbutton.png"
+                    ]
+                },
+                {
+                    "name": "images/owc_card_dravakars_mountain.png",
+                    "size": 992345,
+                    "hash": "a607a4992ed261fd0fe61035245e1f16b0e37d4244f7dcea4a9b58c51fcb6a4d",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/owc_card_dravakars_mountain.png"
+                    ]
+                },
+                {
+                    "name": "images/owc_card_yellow_house_owc.png",
+                    "size": 1194075,
+                    "hash": "5b2d4d23414df3f7c490acbf5b2b688a592386c7e4b9d90e3eda62084102b493",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/owc_card_yellow_house_owc.png"
+                    ]
+                },
+                {
+                    "name": "images/sat_ui_cursor_arrow_active_purple.png",
+                    "size": 6165,
+                    "hash": "261f16f87a9107e55476f5c814365310152237b4dcf4ddc0b04f023bc501b0e3",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/sat_ui_cursor_arrow_active_purple.png"
+                    ]
+                },
+                {
+                    "name": "images/ui_icon_field_upgrade_ring_of_fire.png",
+                    "size": 177894,
+                    "hash": "565b44b2070189cfa3b65c94bd4d37ca403f27dfa3b3770be66144b8077184f6",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/ui_icon_field_upgrade_ring_of_fire.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_ammo_thunderwall_128.png",
+                    "size": 15995,
+                    "hash": "69b541786d277d50998ba39cd71c1c351802e9709a87df723f2a8c2bf00b5706",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_ammo_thunderwall_128.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_ammo_thunderwall_256.png",
+                    "size": 43633,
+                    "hash": "8714facfe6578f94e608a7ebdf3825fe8344051211a28274db2f303d987559b0",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_ammo_thunderwall_256.png"
                     ]
                 },
                 {
@@ -17233,15 +17390,15 @@
                     "size": 397673,
                     "hash": "34815392252bfa43eb3d2bc3c6976fed8378cdc58f33a3e7bc4c9ec672a46cae",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_bo1_map_select_black.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_bo1_map_select_black.png"
                     ]
                 },
                 {
                     "name": "images/vega_bo1_map_select_blue.png",
-                    "size": 873099,
-                    "hash": "cbf24f9ffc585b66df2a14b94cd151603d990f05e4e89ba8f82ac2739dad9386",
+                    "size": 854272,
+                    "hash": "1a313055caed99eb830c3e4b4c45e3b8f4990a63484dd3feee845905f9a823c8",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_bo1_map_select_blue.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_bo1_map_select_blue.png"
                     ]
                 },
                 {
@@ -17249,7 +17406,7 @@
                     "size": 171,
                     "hash": "a59e72df207a28ca538316aab17ba09d5f9bbfdc47038799ed4a03186473d44a",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_btn_fade_both.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_btn_fade_both.png"
                     ]
                 },
                 {
@@ -17257,7 +17414,111 @@
                     "size": 164,
                     "hash": "2fba6cd392024968222bf12e82aa358ad196574c552daa482ecf523e8379b4fa",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_btn_fade_right.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_btn_fade_right.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_crate_thunderwall.png",
+                    "size": 1551979,
+                    "hash": "fc1a678f4a1056a7ddebfa38a3475579723b5489470ed6b20d32ff3a03d28459",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_crate_thunderwall.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_crate_thunderwall_bench.png",
+                    "size": 642577,
+                    "hash": "8f2b4d6bc08b56d9d51d4a09e5adfb663009b7709e81b831a5c480aa7be368d0",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_crate_thunderwall_bench.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_crate_thunderwall_small.png",
+                    "size": 483616,
+                    "hash": "18fd614bf2bc9336d0db4efa548855d613410a73d33291704d2494a68d689867",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_crate_thunderwall_small.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_eternalbtn_b.png",
+                    "size": 194,
+                    "hash": "6887a14ace662ed7388aae765f10d4396b8fc7dcd21d03c0227973dd5b8fcd71",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_eternalbtn_b.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_eternalbtn_bl.png",
+                    "size": 5130,
+                    "hash": "12164051a2422a49e74c5b8b6c14ee66c7486a275e9d6533fca7b198674805aa",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_eternalbtn_bl.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_eternalbtn_br.png",
+                    "size": 4864,
+                    "hash": "7e050ce89827fb33baff3dd5ff6d3236ca45ee42350884305d498ab9a9e20bd5",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_eternalbtn_br.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_eternalbtn_l.png",
+                    "size": 273,
+                    "hash": "09e1b41dd03c6ca2e95768929fd3a1def953781378c24df9697d5e091fe93729",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_eternalbtn_l.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_eternalbtn_r.png",
+                    "size": 303,
+                    "hash": "91accd5a83c52d2c29689df89a0dfb060dff24609c179fb3aa750c64158eed11",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_eternalbtn_r.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_eternalbtn_t.png",
+                    "size": 182,
+                    "hash": "bcd1e614bc937fdac86c329026548b4128cd25dc0fb1365e8f46a8c825c5d825",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_eternalbtn_t.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_eternalbtn_tl.png",
+                    "size": 5022,
+                    "hash": "d980b0263b91b0fc14b9b7587e706e1eb4b5b455dbdb4078053d2ade0f87f9d3",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_eternalbtn_tl.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_eternalbtn_tr.png",
+                    "size": 5513,
+                    "hash": "e153d196719648c6daa46d1c84b592eeeeeb1dfb5cdff6d989b4d4a305ec37e5",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_eternalbtn_tr.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_flask_thunderwall.png",
+                    "size": 78692,
+                    "hash": "97e7104912cc6e4a0ecb1010ed5866678cff11cccfa7c8b051cf38b32dcbce0b",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_flask_thunderwall.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_motd_tree.png",
+                    "size": 221098,
+                    "hash": "79a128a283c323ecf7903fb5811e2358eca03eeac0824e524df5515faaeeb007",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_motd_tree.png"
                     ]
                 },
                 {
@@ -17265,7 +17526,15 @@
                     "size": 41556,
                     "hash": "41742fd19065db1e4a42fa2c357b4f0eb6648e0073d6e15235d3a2997e573506",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_peeksfm_border.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_peeksfm_border.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_pw_infinity.png",
+                    "size": 14761,
+                    "hash": "ff105674d36e18b70fb2fefa9d4c6cbda83e0ee2bd41b283390d1302972b3c99",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_pw_infinity.png"
                     ]
                 },
                 {
@@ -17273,127 +17542,263 @@
                     "size": 4641,
                     "hash": "7e03d0097cec8c55af9b3cafc88c45a718b6750539e56af3fb55b3514d49981d",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_ultra_rarity.png"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_ultra_rarity.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_82df3fea435193f8.ogg",
-                    "size": 4113586,
-                    "hash": "e21c6afb370f5b8167534e73870de620a982bbad30560c2ce733cf6d0e2d1b84",
+                    "name": "images/vega_xmasbtn_b1.png",
+                    "size": 140,
+                    "hash": "e5320dfe54fcab5892c7d8a3e3c900bd5d1f24446b5ceb590da50ab41832abb2",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_82df3fea435193f8.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b1.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_8b251753b52cb709.ogg",
-                    "size": 4048553,
-                    "hash": "34209485704ed7d9c7095634fabcb6572090c7c85ff04fb885f6ddcfce2069ff",
+                    "name": "images/vega_xmasbtn_b11.png",
+                    "size": 248,
+                    "hash": "d28b841188d9ccdb9377c9a941517b69526492e6bd269424d7c264a78c007e35",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_8b251753b52cb709.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b11.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_a125769e83403bce.ogg",
-                    "size": 5044975,
-                    "hash": "e37194078b9b05e1fb4e0d28ea290afa49522aed7d767fac7fe64d682f9e3826",
+                    "name": "images/vega_xmasbtn_b16.png",
+                    "size": 279,
+                    "hash": "7f6d1610f55799de46845fb689795f78c55faefb80741808e3c4e635ea7f58c7",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_a125769e83403bce.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b16.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_a7164e4178e8ded3.ogg",
-                    "size": 3994236,
-                    "hash": "240b1d3ffd456ab4596afbd76f7f7e9bcf61da0cca511c074d9187e2568da78b",
+                    "name": "images/vega_xmasbtn_b2.png",
+                    "size": 182,
+                    "hash": "8c382ecca333266462cf18f7110ff04c3d8078c90ccdec53315db8acef76a9dc",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_a7164e4178e8ded3.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b2.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_a94614dba5f1e323.ogg",
-                    "size": 3825440,
-                    "hash": "b0e4efe3ffe90b891c4358345910739c83b9445ec18392e558ead1e5a16b88bb",
+                    "name": "images/vega_xmasbtn_b22.png",
+                    "size": 308,
+                    "hash": "63db3b48668935a1b6c70d732f8dabe0cfd982fc1dc41ef88e7f2db9f4120e1c",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_a94614dba5f1e323.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b22.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_aecacca9ad913617.ogg",
-                    "size": 5900115,
-                    "hash": "bbfe65ec05f47ba7aafd21b9db141a0b75b168e842ef524170760861913bb713",
+                    "name": "images/vega_xmasbtn_b3.png",
+                    "size": 197,
+                    "hash": "059f08bbcc6f99f3ead655d14e9148758a4b9d6d6b4216012a83fcd7f74b01d5",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_aecacca9ad913617.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b3.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_b4564ff9d10ef996.ogg",
-                    "size": 4730742,
-                    "hash": "063dcc5f54f3168acf42c89a3497c39cca4d0fdd7738fe8fac21e5ae3345bfd5",
+                    "name": "images/vega_xmasbtn_b32.png",
+                    "size": 364,
+                    "hash": "8a5116a3def9f480a7ca4ff9df08d4f262939a140c6ebb06d335fad411f3bdb5",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_b4564ff9d10ef996.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b32.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_bbc6f0cdd67a0cdd.ogg",
-                    "size": 4665877,
-                    "hash": "eba66720b90ade2f0a1079504be5ab46590b18eca1dc28a3f1caaf9159b4c1c8",
+                    "name": "images/vega_xmasbtn_b4.png",
+                    "size": 209,
+                    "hash": "1277473d39d0343fc87f91349a049b74396535041efc6f3285d637fb9c720b62",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_bbc6f0cdd67a0cdd.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b4.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_c62185f5db3bc23b.ogg",
-                    "size": 3932551,
-                    "hash": "f7a4aa540d718da7a344bb8eed78cf210f4f696453ae804ec19e44d0cfa54693",
+                    "name": "images/vega_xmasbtn_b45.png",
+                    "size": 426,
+                    "hash": "c247aa78d53e76e88fc2133a169d91fa9ac252d16da01af145b902c3e63ee451",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_c62185f5db3bc23b.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b45.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_d45f2b21785ec9bb.ogg",
-                    "size": 4085117,
-                    "hash": "d2f3e17af76e5a45ad0463070afd4b6357543592982b8b161f07ff0bf2731d7f",
+                    "name": "images/vega_xmasbtn_b6.png",
+                    "size": 222,
+                    "hash": "0dcd9c59e00228b1f8bfeb59bd83c045ddf94650fdce97dab2b1928b1d484603",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_d45f2b21785ec9bb.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b6.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_d5a83e1da165bfca.ogg",
-                    "size": 3478207,
-                    "hash": "a12e484b8ce65f9f92e6612808ce82e88c9f72d198f40903c20cd6f807732941",
+                    "name": "images/vega_xmasbtn_b64.png",
+                    "size": 537,
+                    "hash": "ab385615e49114afa5b521f2cbbbb04b890d8a610b1566941e58bc9e682b606c",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_d5a83e1da165bfca.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b64.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_e537dba0cb15e5c8.ogg",
-                    "size": 3926830,
-                    "hash": "ae6016aaaf0e7ed6336cec58930808ffce99dcdf941c258ca5e17310dd89f970",
+                    "name": "images/vega_xmasbtn_b8.png",
+                    "size": 238,
+                    "hash": "646b21da3fc783c763cdd871a9c990a801a4ded1b68fe4dc6ea2a75ebc021720",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_e537dba0cb15e5c8.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_b8.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_e625b4b04b2e3b98.ogg",
-                    "size": 4319803,
-                    "hash": "915758bef3d61052a558f4ebb25fb6269d35a37f331e7dabb6bac2eb40b8b4b8",
+                    "name": "images/vega_xmasbtn_bl.png",
+                    "size": 214,
+                    "hash": "0d222a57ed512dbb6b3feecc889670cf81b7555bb4eb2c9d29a34e0086e77415",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_e625b4b04b2e3b98.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_bl.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_ed8baeaed7dcab32.ogg",
-                    "size": 4253242,
-                    "hash": "df69024b5821cc00222524dc78ecce88e23c31f62c6ef47d111f7474ddfbcd78",
+                    "name": "images/vega_xmasbtn_br.png",
+                    "size": 224,
+                    "hash": "ef80064a8cfe429c1396bae4294c37f3399da37d10e200be34a60ae95d1668bb",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_ed8baeaed7dcab32.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_br.png"
                     ]
                 },
                 {
-                    "name": "audio/hash_edb725b259cc6284.ogg",
-                    "size": 2877266,
-                    "hash": "758fbb3038f35096f611bbe8fe9ac38a3c965d3e342a8b972760b0c1e746ccc0",
+                    "name": "images/vega_xmasbtn_c.png",
+                    "size": 78,
+                    "hash": "256c598321e3c7783d87722666075a5b63328c00745696586da2f60b7aadaff0",
                     "urls": [
-                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_edb725b259cc6284.ogg"
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_c.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_l.png",
+                    "size": 253,
+                    "hash": "8e962a79cbe8e82566b3e5d0724169f7484c5d7bb2a230f1ae1d9e4cc2145c83",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_l.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_r.png",
+                    "size": 223,
+                    "hash": "05618daffc9471424eb791550c5237c7c39c0d8607faebe5a8aa666fe90c6ef9",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_r.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t1.png",
+                    "size": 173,
+                    "hash": "892346c099647150a3fea55a0eb62bbaca61dae908fdc8295f5692e3c4b509e1",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t1.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t11.png",
+                    "size": 282,
+                    "hash": "5ac868c886557915184f7c34e5f8d46effa9e08255fc18b06b03957d67ffbe8c",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t11.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t16.png",
+                    "size": 317,
+                    "hash": "a9fcaec074d06a61f000fc2ce7358de02735a0c6543821d1d1780f429a74a71f",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t16.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t2.png",
+                    "size": 199,
+                    "hash": "b46dcce33b67f777b4741d124ea59221b801de08cd0f232e25e548f1589d1260",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t2.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t22.png",
+                    "size": 350,
+                    "hash": "ae9d5900b57a809a362948d57557046245bada7b90b8b9cfe91bba9dde574ba9",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t22.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t3.png",
+                    "size": 221,
+                    "hash": "70e58b4cc9208bb8975d16846447bffa70687a544b666cc5e511368e89862108",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t3.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t32.png",
+                    "size": 415,
+                    "hash": "3f4351574e03677bc2a950b631a8969287d936c88a265b5499b2756e7acf50f5",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t32.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t4.png",
+                    "size": 237,
+                    "hash": "f96b6f6ff278c15f3a10304decf95768e77281b5bf5c7fce574a2ed65e01dba8",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t4.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t45.png",
+                    "size": 502,
+                    "hash": "da4f8b6b5d8a1fabdf6439e77720eccf9bc0d368fa564b19eebbb224b47ff59d",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t45.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t6.png",
+                    "size": 249,
+                    "hash": "228ab596b38ca01e0e3bb50af9397f8bc33995c29e4bf28c9b1d4e5b82f4f523",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t6.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t64.png",
+                    "size": 634,
+                    "hash": "754bf51e4bef0d3574b251469cd996d01839a4e2c40fa18dab459e01d83b127c",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t64.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_t8.png",
+                    "size": 271,
+                    "hash": "7cd5b112f2ff343a9832949f5835f9bdc7f514e30ce26a2904ebab63458c788a",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_t8.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_tl.png",
+                    "size": 226,
+                    "hash": "0e451d5e7f9c413af897cd4edc58afc195ec9161f5a638e7f38d9af5744aa559",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_tl.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_xmasbtn_tr.png",
+                    "size": 242,
+                    "hash": "24564d57dd9ea6134c83c7de07d8f5cfaa887b20902a292be70346b34ba7e936",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/vega_xmasbtn_tr.png"
+                    ]
+                },
+                {
+                    "name": "images/xmas_ui_cursor_arrow_active.png",
+                    "size": 352,
+                    "hash": "5db1ee5bf4d65e6241c792746da8e39164bb51579674a64907d86a11b4fc3d8c",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.1.1/xmas_ui_cursor_arrow_active.png"
                     ]
                 }
             ]
@@ -17403,16 +17808,79 @@
             "type": "script",
             "name": "Pre-Nuked",
             "author": "DellxCell",
-            "version": "1.0",
-            "description": "Survival in the intact neighborhood of Paradox Junction, before the blast, in Survival and Cursed Survival. Install Pre-Nuked Save Identity with it for Save & Quit.",
-            "image": "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/preview.jpg",
+            "version": "1.2",
+            "description": "Survive in the intact neighborhood of Paradox Junction in Survival, Cursed Survival, or Mister Peeks Mayhem. Includes Save & Quit.",
             "files": [
+                {
+                    "name": "mod.json",
+                    "size": 230,
+                    "hash": "ca0a7028cfc39fe37012fe15a248bfee0d42e1482f3fbd88bfc6ebf74f2ae925",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_manifest.json"
+                    ]
+                },
                 {
                     "name": "images/pre_nuked_card.png",
                     "size": 682395,
                     "hash": "c3783fac1e0b4a9c5a26856d9089f867a1cfaf20c0b63b3530fd897e86dfb7d3",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_card.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_card.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_01.png",
+                    "size": 10168259,
+                    "hash": "d7a4efab466f0ac1bfc9edf38c8f6d255cf5b2acfdf1db6b1747637193f91cad",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_exfil_cloud_outro_01.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_02.png",
+                    "size": 12169851,
+                    "hash": "23196d539d0ce4ef5a9fdf9789478ba7ec79fa89c08d7caadf7b603c9c70700a",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_exfil_cloud_outro_02.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_03.png",
+                    "size": 12149330,
+                    "hash": "7d32916b38072408ad0db768d0f676ecc0f59adf391843486b2b7aee7a1268d6",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_exfil_cloud_outro_03.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_04.png",
+                    "size": 12069693,
+                    "hash": "d209a7478751a316c755003e3ba8e92f1361934719b9f8baa558664ff3876909",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_exfil_cloud_outro_04.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_05.png",
+                    "size": 12053684,
+                    "hash": "23c1a4be1e8589ff7302bc17f4d854218d2aed7260392d2de69d24e29fea95ac",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_exfil_cloud_outro_05.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_06.png",
+                    "size": 9910915,
+                    "hash": "c81856b113bbd4bf656e3baf7c8392062f74acac051aa4b33e7b7d18b87fdf73",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_exfil_cloud_outro_06.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_results.png",
+                    "size": 580439,
+                    "hash": "8f740e9dcb51dae277bf32dfc9c9f3ffdd6e5f6724148151d3f3a1e391598e5a",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_exfil_results.png"
                     ]
                 },
                 {
@@ -17420,7 +17888,7 @@
                     "size": 6757516,
                     "hash": "609aecfcbcd7503004d74e49e42430e65e101f280dfb0c30af10060e82456f6f",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_01.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_intro_01.png"
                     ]
                 },
                 {
@@ -17428,7 +17896,7 @@
                     "size": 7659954,
                     "hash": "d82e72c4539bd35699a2a1cfe74d6c7efb7cc3f56f44bfa448ebf8a4b52ca390",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_02.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_intro_02.png"
                     ]
                 },
                 {
@@ -17436,7 +17904,7 @@
                     "size": 5819523,
                     "hash": "d6c8fea5d1c01d48bfc0cf4c679ab51aaf7bed9888cd239b46ed61bedd9038fc",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_03.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_intro_03.png"
                     ]
                 },
                 {
@@ -17444,7 +17912,7 @@
                     "size": 7707211,
                     "hash": "3aa598d047c4bc8636f20f406197e416d004a8e712f6f3f76dcf4b842f8849c0",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_04.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_intro_04.png"
                     ]
                 },
                 {
@@ -17452,7 +17920,7 @@
                     "size": 1557588,
                     "hash": "2bd93612d10cd3b8f1d4a6625b13e2b3f4ecbaae67dd3eb690f7cdad5e116d96",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_objective_left.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_objective_left.png"
                     ]
                 },
                 {
@@ -17460,7 +17928,7 @@
                     "size": 1683617,
                     "hash": "bec14eb79add8840ad12d96305cb0c40089fa7461d42babc06cdda1037103526",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_objective_middle.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_objective_middle.png"
                     ]
                 },
                 {
@@ -17468,7 +17936,7 @@
                     "size": 1602772,
                     "hash": "9d5023fb0c167160e823ce4fee32ce011808fe1dad61014efd1ca3e0b3c3bc63",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_objective_right.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_objective_right.png"
                     ]
                 },
                 {
@@ -17476,7 +17944,7 @@
                     "size": 454649,
                     "hash": "d5150e961f54ec078921a05984460dc1369dea937720beeb378bed5822a3a056",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_save_preview.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_save_preview.png"
                     ]
                 },
                 {
@@ -17484,39 +17952,31 @@
                     "size": 107228,
                     "hash": "7e729c7a87c0569352a9d82117febb9f3e7eae870d8bcccac14dba93e638dd42",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_save_row.png"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/pre_nuked_save_row.png"
                     ]
                 },
                 {
                     "name": "lua/zm_pre_nuked_intro_post.lua",
-                    "size": 18480,
-                    "hash": "353b6ab73adc34bcd7b1cfd3cc301ea7acace715347d4ce3e6cb17ea0d337e97",
+                    "size": 27658,
+                    "hash": "d40b77c53af3af084be89f33ec1e9fcfb2f6df81bcaa9eb63906bcf15c9f095d",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked_intro_post.lua"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/zm_pre_nuked_intro_post.lua"
                     ]
                 },
                 {
                     "name": "lua/zm_pre_nuked_post.lua",
-                    "size": 49065,
-                    "hash": "07d11f5445c1c38870668a3895f581eedc84ca660f74274ccbbae448d6a72b7a",
+                    "size": 61298,
+                    "hash": "71d5643ec9dd384bc00fde628710ff97d6cd5cf2e58a74b8eb7ce828b4b3d5a6",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked_post.lua"
-                    ]
-                },
-                {
-                    "name": "mod.json",
-                    "size": 235,
-                    "hash": "e603807cd26d16e7c706e4f0907ceeb181a5a33cd30aa04aaa8d9f31534d097c",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/mod.json"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/zm_pre_nuked_post.lua"
                     ]
                 },
                 {
                     "name": "scripts/zm_pre_nuked.gsc",
-                    "size": 67809,
-                    "hash": "2394ef6e39dd8dab41b2e2f323705ed1aefa7d9429bd0ea285d7a8f0b1980c55",
+                    "size": 88215,
+                    "hash": "b0423062cb2c3ccf0ffbca62d5735aa9563c20033a1cdbcdab5582ebb63a764b",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked.gsc"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/zm_pre_nuked.gsc"
                     ]
                 },
                 {
@@ -17524,29 +17984,11 @@
                     "size": 2953,
                     "hash": "d2a359daea31de18abcdb51794cde9cc304812bca6d496cbb029ace851aaea06",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked_table.gsc"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/zm_pre_nuked_table.gsc"
                     ]
                 }
-            ]
-        },
-        {
-            "id": "pre_nuked_stock_save",
-            "type": "script",
-            "name": "Pre-Nuked Save Identity",
-            "author": "DellxCell",
-            "version": "1",
-            "description": "Companion to Pre-Nuked, needed for Save & Quit. Pre-Nuked switches it on and off by itself, so leave it as it is.",
-            "image": "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/preview.jpg",
-            "files": [
-                {
-                    "name": "mod.json",
-                    "size": 190,
-                    "hash": "7f1f53dd7b1fa5ec1e3a356f58431fde49a16c9e47440bf012c35e81502ead97",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_stock_save_mod.json"
-                    ]
-                }
-            ]
+            ],
+            "image": "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.2/preview.png"
         },
         {
             "id": "zm_carry_over",
@@ -17658,16 +18100,24 @@
             "type": "script",
             "name": "Nuketown",
             "author": "DellxCell",
-            "version": "1.2",
+            "version": "1.3",
             "description": "Adds Nuketown to Survival and Cursed Survival, including Mr. Peeks Mayhem through relic selection. Trinity Ave is sealed by the truck. All 14 individual perk machines, the Arsenal and Pack-a-Punch drop onto separate random spots. Wunderfizz is disabled. The wooden past-timeline Mystery Box stands at each Nuketown Box spot. Drop HUD and GobbleGums switch on the Confirm Loadout screen.",
-            "image": "https://github.com/DellxCell/Nuketown/releases/download/v1.2/preview.jpg",
+            "image": "https://github.com/DellxCell/Nuketown/releases/download/v1.3/preview.jpg",
             "files": [
+                {
+                    "name": "mod.json",
+                    "size": 485,
+                    "hash": "da082fa30bdfd8e82859bd68841fee3b3ed83eb60e9e9aa3a00aaa8577db04f0",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/mod.json"
+                    ]
+                },
                 {
                     "name": "images/nd_stopwatch_face.png",
                     "size": 395009,
                     "hash": "addd8c313e1dbd8817b96784fb4a0f2df19fc1976a326bb49a9eb5b941a2b2b4",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nd_stopwatch_face.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nd_stopwatch_face.png"
                     ]
                 },
                 {
@@ -17675,7 +18125,7 @@
                     "size": 261100,
                     "hash": "deb671a8791d340bef3808d6da182c70e4fcd8ac8854e82bc9e8781689788847",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nd_stopwatch_glass.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nd_stopwatch_glass.png"
                     ]
                 },
                 {
@@ -17683,7 +18133,7 @@
                     "size": 13716,
                     "hash": "63ced26d7465d84ff37b2eb5f3690865bb55b355930f9584fcfa469db732b7f8",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nd_stopwatch_needle.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nd_stopwatch_needle.png"
                     ]
                 },
                 {
@@ -17691,7 +18141,7 @@
                     "size": 10897732,
                     "hash": "b962dc95d1a3abc881d66de9e79284df092b8434a72805445428f3cc689b43df",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_loading_screen.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nt_loading_screen.png"
                     ]
                 },
                 {
@@ -17699,7 +18149,7 @@
                     "size": 1669141,
                     "hash": "8b62f882adcf40acb0b641db98658cba72d9ba5edfdad925502d006eaf128360",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_objective_left.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nt_objective_left.png"
                     ]
                 },
                 {
@@ -17707,7 +18157,7 @@
                     "size": 1813910,
                     "hash": "4645f63ee8987cc70aef2214ea505f38615ea43959c530c5b804a083d967f438",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_objective_middle.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nt_objective_middle.png"
                     ]
                 },
                 {
@@ -17715,23 +18165,23 @@
                     "size": 1379921,
                     "hash": "3ba3741f010e833bb7b61552796f211ea1e668df8d7a04118f8bda0e7b0a4751",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_objective_right.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nt_objective_right.png"
                     ]
                 },
                 {
                     "name": "lua/zm_nuked_drops_fade_post.lua",
                     "size": 56831,
-                    "hash": "069ac90405e6c209183e69bc55121e85c30747b28bae9567b030cbe65096f8ab",
+                    "hash": "72aebbe43ee686ec02115510121f5116bccda08d1e1cb1e3c1ee3c06f2dfd5b0",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops_fade_post.lua"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_fade_post.lua"
                     ]
                 },
                 {
                     "name": "lua/zm_nuked_drops_nuketown_post.lua",
-                    "size": 78021,
-                    "hash": "5b96cf5d19b8d15ee7e165bb1c6156cb4d61cd78fc9a5d61b1ff0ea46f78a019",
+                    "size": 86528,
+                    "hash": "3e074edc64bc1e770d4998806dad9a3152043232f94a0b657227e49108a51e94",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops_nuketown_post.lua"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_nuketown_post.lua"
                     ]
                 },
                 {
@@ -17739,23 +18189,31 @@
                     "size": 2355,
                     "hash": "cfeebc32db89fc49d242f89f93983cef22dde4555a16c054105c8b05f6db0355",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops_options_post.lua"
-                    ]
-                },
-                {
-                    "name": "mod.json",
-                    "size": 485,
-                    "hash": "1d8b2a883ac9ca8a0c411dba92abdc2ea56bf907b07fd5a34d8b1636fa80b874",
-                    "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/mod.json"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_options_post.lua"
                     ]
                 },
                 {
                     "name": "scripts/zm_nuked_drops.gsc",
                     "size": 126439,
-                    "hash": "9f2c3338b84fd2b3563137069c690b4bcee26529b2e49ae826e3c32ccfff2e7e",
+                    "hash": "c1a722b7d704c2b4a0d8b168b9c57c1022033a503cb99b7399fd7fd59ac62c3e",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops.gsc"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_nuked_drops_cursed.gsc",
+                    "size": 1610,
+                    "hash": "8f3958b037d693c9ca10f7063e6cd2bf4557c07c63dbf0fdf106780543cd81a8",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_cursed.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_nuked_drops_save.gsc",
+                    "size": 9796,
+                    "hash": "95a17db6f4e2717c214ce5ccd94b6779c499b17822fc7df1c61162e23ba014b8",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_save.gsc"
                     ]
                 }
             ]
@@ -18175,6 +18633,322 @@
                     "hash": "b0202ec5f8dafbe5bbd8b83d9d547f8d196ae23fc3ea5b15daa4bb64cbc23890",
                     "urls": [
                         "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v2/k_gesture_wheel.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "rex_survival",
+            "type": "script",
+            "name": "Rex Infernus Survival",
+            "author": "n1c0la597",
+            "version": "1.0",
+            "description": "Survive endless waves in the Rex Infernus arena. Take on elite enemies, upgrade your gear and choose between timed extraction and a 100,000-essence escape.",
+            "image": "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 303,
+                    "hash": "c7cc826bde076c218688040b0c3d60199e2fba60be815ee8262ef4b71c961865",
+                    "urls": [
+                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/rex_survival.gsc",
+                    "size": 41620,
+                    "hash": "845ef6a09d7e1e27d71526eca83daa089a808283848fad943fcae1de0c232e20",
+                    "urls": [
+                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/rex_survival.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/zm_rex_survival_post.lua",
+                    "size": 10227,
+                    "hash": "8e64e69e2c2eee7223f06735813734bc2560cc4f413ee030106478f779361b44",
+                    "urls": [
+                        "https://github.com/n1c0la597/rex-survival/releases/download/v1.0/zm_rex_survival_post.lua"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "zm_wingsuit_parkour",
+            "type": "script",
+            "name": "Wingsuit + Parkour",
+            "author": "Sunn",
+            "version": "1.0",
+            "description": "Adds an Endgame-style wingsuit to Zombies, slightly less powerful. Ashes of the Damned and Rex Infernus each have a parkour race: open up the map, then interact with the green light to start. Checkpoints, timer, personal bests and more! More maps could be added later if I can remove invisible walls on them. Level editor commands are included too: you can enable them at the top of scripts/zm_wingsuit_parkour.gsc.",
+            "image": "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/wingsuit-parkour-v1.0/preview_wingsuit_parkour.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 490,
+                    "hash": "9879f1cd1787fb3241ec0a2f77c25c419f5831db994b3af083ccbbfd8b4095a6",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/wingsuit-parkour-v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_wingsuit_parkour.gsc",
+                    "size": 120071,
+                    "hash": "80e5b198ed846979777d917a79062fe24811ec74d418cfa7794eff75952e1233",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/wingsuit-parkour-v1.0/zm_wingsuit_parkour.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/zm_wingsuit_parkour_post.lua",
+                    "size": 8978,
+                    "hash": "e0dd4ff9045181bd8c0118ab605cee3e36bc1b0d392ffecc16887b0c912aa33e",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/wingsuit-parkour-v1.0/zm_wingsuit_parkour_post.lua"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "zm_map_menu",
+            "type": "ui",
+            "name": "Map Menu",
+            "author": "Sunn",
+            "version": "1.0",
+            "description": "Sets up your match on a single page, with a picture for every map. Customize the display and the match, play music with the built-in player, and choose from many modes, including Rogue Run: The Haunting and Zombie Battle on all maps. Thanks to Gauty for the help with the direct start and the music: check out the Vega Menu mod for another super cool menu!",
+            "image": "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/preview_map_menu.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 498,
+                    "hash": "4ad9eea40bc34352d6eab78c2f302feb63be9c98de1bca6071b721911497e43e",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_map_menu_post.lua",
+                    "size": 112816,
+                    "hash": "121bcbca7a6e1bf230e38717f5bc7b6d0db8f56ddad3f4d75c28adf02340b512",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/zm_map_menu_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/titles.lua",
+                    "size": 1278,
+                    "hash": "dd614e611a96522dd5ab4cb80862c594d21424eb797892cf83ed99e76ab74267",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/titles.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_map_menu.gsc",
+                    "size": 2631,
+                    "hash": "4b5ac52699863bd45e71a44e543a282bb79d3d02001a875221d7ada71a07f3cc",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/zm_map_menu.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_map_menu_rex.gsc",
+                    "size": 1358,
+                    "hash": "174ac1689a31b2c32eea103a175c8c418906ae54a776fd9638939bfed7550fdf",
+                    "urls": [
+                        "https://github.com/Sunnard99/bo7-zombies-mods/releases/download/map-menu-v1.0/zm_map_menu_rex.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "elemental_gauntlets",
+            "type": "script",
+            "name": "Elemental Gauntlets",
+            "author": "Omar",
+            "version": "1",
+            "description": "Ashes of the Damned only. Four side quests turn the Necrofluid Gauntlet elemental: Storm, Gersh, Rot and Ash, each with its own power and camo. Host only in co-op.",
+            "image": "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 441,
+                    "hash": "dc915d94f053ae70b0b2123ea40caefe8505c4d57230635f440d44451ec2f531",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/mod.json"
+                    ]
+                },
+                {
+                    "name": "images/aotd_gersh_shard_icon.png",
+                    "size": 64702,
+                    "hash": "e112ed0ac60b0fa8e78f5db761b65cb5ef4f57a85fa76a78942ce5d9c9291309",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/aotd_gersh_shard_icon.png"
+                    ]
+                },
+                {
+                    "name": "images/aotd_gs_spike_icon.png",
+                    "size": 42318,
+                    "hash": "60c9bf76520ce8ed88cc01283cce3dadf51b0405063af6d91a54d0c5c5eed0f3",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/aotd_gs_spike_icon.png"
+                    ]
+                },
+                {
+                    "name": "lua/aotd_gs_card_post.lua",
+                    "size": 24686,
+                    "hash": "8301fc5109fedc8c5267ca08ea4ff5460c617a8bff627269175d5afd372e6a31",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/aotd_gs_card_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash.gsc",
+                    "size": 72343,
+                    "hash": "adcac2907c4bf4300dd06011772318b65716f54da8fb30985192f9dc32dd1383",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_rw.gsc",
+                    "size": 122152,
+                    "hash": "ecfe5944538443526609b76b10993fb797f87e1fe8fbd6220917d5621052055e",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_rw.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_s1.gsc",
+                    "size": 122049,
+                    "hash": "90780cebb705afa53be7c9c1333d79edff51412cbfe105091702949653f4ff9f",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_s1.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_s3.gsc",
+                    "size": 69681,
+                    "hash": "7c9fb7795b0f8ac8e6e853744e542420a39f99c05f7352ac321e0ee0d1f967a8",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_s3.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_s5.gsc",
+                    "size": 186256,
+                    "hash": "389b839dda721ec49f926b0bc1e8fa03629092178ddd5898255e87bbbd0d5ed4",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_s5.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_test.gsc",
+                    "size": 119613,
+                    "hash": "f0e53019969a2661d5d0a28266f07f69e5aebfbe0abd65e00582ed873a30fb9d",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_test.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_base.gsc",
+                    "size": 6569,
+                    "hash": "4b96efe599f0bd5bd32d0afbfbf74d8680f6bf8738bc4a2115e112950806d928",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_base.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_camo_test.gsc",
+                    "size": 14325,
+                    "hash": "c66c25b08d2fabc01c18f2ecafc1934ef53abc94a851a2a5f4a44140e65897b1",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_camo_test.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_canister.gsc",
+                    "size": 2654,
+                    "hash": "c2f8d6bd10c1d22d4d5961c3a7d4cbac6e96edc8d5c7fb4c053358ef2cece076",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_canister.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_fxcheck.gsc",
+                    "size": 5750,
+                    "hash": "cac2b40104d9ad3d17c16cee4b7621d55e987881c7a613e21f5eaee188f7b980",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_fxcheck.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_gersh.gsc",
+                    "size": 365176,
+                    "hash": "c6b0a5fcdbbe2f201bf75e5aa7de08684926e046934de02edf537ef37e596569",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_gersh.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_gersh_s5.gsc",
+                    "size": 47751,
+                    "hash": "75a79a3e0d0e12e35bc6781bbf01e706d1da87f268d58f6761a64b72085bb7cd",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_gersh_s5.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_hvt.gsc",
+                    "size": 26242,
+                    "hash": "28b09eec61b3f058d443f1e24d6c408aed6f8ad7f907449eed3f5b44d85706d2",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_hvt.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot.gsc",
+                    "size": 357512,
+                    "hash": "138d257eb394a67a94b34a33815fed182bab684cf6a5a8281e52bbbda95fd202",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot_end.gsc",
+                    "size": 226236,
+                    "hash": "adcd0a1dfdce409038646b6099eb58426667a3fb7762332da2e6b59769013932",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot_end.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot_pod.gsc",
+                    "size": 101109,
+                    "hash": "e97d0d7a79a38e251ce3121ef8c8dd49c6a0b0ec44ee29bb71ad6aed148eaed4",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot_pod.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot_rw.gsc",
+                    "size": 114095,
+                    "hash": "c7bc83efcbd66a0660833d5ae0f78aab3c7e306f4cc5047292a50159c516299b",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot_rw.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot_s3.gsc",
+                    "size": 107654,
+                    "hash": "c224f36716859af48b92e5897c37156dd92329afcd04286c09d45d4e52a42b94",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot_s3.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_storm.gsc",
+                    "size": 176284,
+                    "hash": "7ea2c637ed44a25c85e785fab628c595ee29c3f00705292fc779cda6a9da84dc",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_storm.gsc"
                     ]
                 }
             ]
