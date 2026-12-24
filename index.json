@@ -18178,6 +18178,201 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "elemental_gauntlets",
+            "type": "script",
+            "name": "Elemental Gauntlets",
+            "author": "Omar",
+            "version": "1",
+            "description": "Ashes of the Damned only. Four side quests turn the Necrofluid Gauntlet elemental: Storm, Gersh, Rot and Ash, each with its own power and camo. Host only in co-op.",
+            "image": "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 441,
+                    "hash": "dc915d94f053ae70b0b2123ea40caefe8505c4d57230635f440d44451ec2f531",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/mod.json"
+                    ]
+                },
+                {
+                    "name": "images/aotd_gersh_shard_icon.png",
+                    "size": 64702,
+                    "hash": "e112ed0ac60b0fa8e78f5db761b65cb5ef4f57a85fa76a78942ce5d9c9291309",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/aotd_gersh_shard_icon.png"
+                    ]
+                },
+                {
+                    "name": "images/aotd_gs_spike_icon.png",
+                    "size": 42318,
+                    "hash": "60c9bf76520ce8ed88cc01283cce3dadf51b0405063af6d91a54d0c5c5eed0f3",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/aotd_gs_spike_icon.png"
+                    ]
+                },
+                {
+                    "name": "lua/aotd_gs_card_post.lua",
+                    "size": 24686,
+                    "hash": "8301fc5109fedc8c5267ca08ea4ff5460c617a8bff627269175d5afd372e6a31",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/aotd_gs_card_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash.gsc",
+                    "size": 72343,
+                    "hash": "adcac2907c4bf4300dd06011772318b65716f54da8fb30985192f9dc32dd1383",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_rw.gsc",
+                    "size": 122152,
+                    "hash": "ecfe5944538443526609b76b10993fb797f87e1fe8fbd6220917d5621052055e",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_rw.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_s1.gsc",
+                    "size": 122049,
+                    "hash": "90780cebb705afa53be7c9c1333d79edff51412cbfe105091702949653f4ff9f",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_s1.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_s3.gsc",
+                    "size": 69681,
+                    "hash": "7c9fb7795b0f8ac8e6e853744e542420a39f99c05f7352ac321e0ee0d1f967a8",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_s3.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_s5.gsc",
+                    "size": 186256,
+                    "hash": "389b839dda721ec49f926b0bc1e8fa03629092178ddd5898255e87bbbd0d5ed4",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_s5.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_ash_test.gsc",
+                    "size": 119613,
+                    "hash": "f0e53019969a2661d5d0a28266f07f69e5aebfbe0abd65e00582ed873a30fb9d",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_ash_test.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_base.gsc",
+                    "size": 6569,
+                    "hash": "4b96efe599f0bd5bd32d0afbfbf74d8680f6bf8738bc4a2115e112950806d928",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_base.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_camo_test.gsc",
+                    "size": 14325,
+                    "hash": "c66c25b08d2fabc01c18f2ecafc1934ef53abc94a851a2a5f4a44140e65897b1",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_camo_test.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_canister.gsc",
+                    "size": 2654,
+                    "hash": "c2f8d6bd10c1d22d4d5961c3a7d4cbac6e96edc8d5c7fb4c053358ef2cece076",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_canister.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_fxcheck.gsc",
+                    "size": 5750,
+                    "hash": "cac2b40104d9ad3d17c16cee4b7621d55e987881c7a613e21f5eaee188f7b980",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_fxcheck.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_gersh.gsc",
+                    "size": 365176,
+                    "hash": "c6b0a5fcdbbe2f201bf75e5aa7de08684926e046934de02edf537ef37e596569",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_gersh.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_gersh_s5.gsc",
+                    "size": 47751,
+                    "hash": "75a79a3e0d0e12e35bc6781bbf01e706d1da87f268d58f6761a64b72085bb7cd",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_gersh_s5.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_hvt.gsc",
+                    "size": 26242,
+                    "hash": "28b09eec61b3f058d443f1e24d6c408aed6f8ad7f907449eed3f5b44d85706d2",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_hvt.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot.gsc",
+                    "size": 357512,
+                    "hash": "138d257eb394a67a94b34a33815fed182bab684cf6a5a8281e52bbbda95fd202",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot_end.gsc",
+                    "size": 226236,
+                    "hash": "adcd0a1dfdce409038646b6099eb58426667a3fb7762332da2e6b59769013932",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot_end.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot_pod.gsc",
+                    "size": 101109,
+                    "hash": "e97d0d7a79a38e251ce3121ef8c8dd49c6a0b0ec44ee29bb71ad6aed148eaed4",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot_pod.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot_rw.gsc",
+                    "size": 114095,
+                    "hash": "c7bc83efcbd66a0660833d5ae0f78aab3c7e306f4cc5047292a50159c516299b",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot_rw.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_rot_s3.gsc",
+                    "size": 107654,
+                    "hash": "c224f36716859af48b92e5897c37156dd92329afcd04286c09d45d4e52a42b94",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_rot_s3.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_aotd_storm.gsc",
+                    "size": 176284,
+                    "hash": "7ea2c637ed44a25c85e785fab628c595ee29c3f00705292fc779cda6a9da84dc",
+                    "urls": [
+                        "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_storm.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
