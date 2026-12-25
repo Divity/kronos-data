@@ -18952,6 +18952,41 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "bw_zombie_walk",
+            "type": "script",
+            "name": "Blackwing Zombie Walk",
+            "author": "Blackwing Station",
+            "version": "3.1",
+            "description": "Helper script for maps made with the Blackwing map tools: zombies walk, run and crawl instead of sliding. It does nothing on BO7's own maps. The tools are PC programs with their own download: github.com/matthewgordy5678/blackwing-station-bo7",
+            "image": "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/zombie-walk-v3.1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 282,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/zombie-walk-v3.1/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_blackwing_ownhud.gsc",
+                    "size": 4547,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/zombie-walk-v3.1/zm_blackwing_ownhud.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_blackwing_zwalk.gsc",
+                    "size": 26566,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/zombie-walk-v3.1/zm_blackwing_zwalk.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
