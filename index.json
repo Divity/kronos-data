@@ -18952,6 +18952,65 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "blackwing_station",
+            "type": "script",
+            "name": "Blackwing Station: Outbreak",
+            "author": "Blackwing Station",
+            "version": "1.0",
+            "description": "Scripts and UI only (no .ff geometry, models, or Stock Mod Zones packs): adds the Blackwing Station: Outbreak custom Survival and Cursed Survival rows on Ashes of the Damned (zone_launchpad), a drawn loading screen, and a best-round tracker. Pairs with Blackwing Station Menu.",
+            "image": "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/blackwing-station-v1.0/blackwing_station_card.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 299,
+                    "hash": "a167f80def588787f45c5757027b31861e9411ee6b34249d4be101ee5854451c",
+                    "urls": [
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/blackwing-station-v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "images/blackwing_station_card.png",
+                    "size": 208753,
+                    "hash": "d8690ec174b950780391f9bc501e6573d8f2ea62cd3fa4b086dfa7a1d855f45a",
+                    "urls": [
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/blackwing-station-v1.0/blackwing_station_card.png"
+                    ]
+                },
+                {
+                    "name": "images/blackwing_station_loading.png",
+                    "size": 84366,
+                    "hash": "27be357118bd986b10db372af34e9eabe8668a8c2df794a500306328289a99f9",
+                    "urls": [
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/blackwing-station-v1.0/blackwing_station_loading.png"
+                    ]
+                },
+                {
+                    "name": "lua/blackwing_loading_post.lua",
+                    "size": 3672,
+                    "hash": "2fe6b0aa3e5317f4aa1e9268f0ed421a8d0a48fc9a23dfbae68b24208e81585c",
+                    "urls": [
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/blackwing-station-v1.0/blackwing_loading_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_blackwing_station_post.lua",
+                    "size": 21668,
+                    "hash": "51c9f34cc0dbb86fe8523bab2e2b671cec29b201a91749d342c9d7644440e71a",
+                    "urls": [
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/blackwing-station-v1.0/zm_blackwing_station_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_blackwing_station.gsc",
+                    "size": 2335,
+                    "hash": "00d1824c4f24b676cd9b85dcca9d31f67f00b49e683922dbaf5a9059e6da4e4f",
+                    "urls": [
+                        "https://github.com/matthewgordy5678/blackwing-station-bo7/releases/download/blackwing-station-v1.0/zm_blackwing_station.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
