@@ -18951,6 +18951,174 @@
                         "https://github.com/Veptomsfriend/elemental-gauntlets/releases/download/1/zm_aotd_storm.gsc"
                     ]
                 }
+                {
+   {
+    "id": "mister_peeks_gumballs",
+    "type": "ui",
+    "name": "Mister Peeks Gumballs",
+    "author": "BeanBeanie",
+    "version": "5.21",
+    "description": "Mister Peeks runs the gumball factory: earn Liquid Divinium from purchases and late exfils in Zombies, power up to three vats with it and make GobbleGums, with 2X vats, Power Boosts and free vials. Needs a full game restart after installing. Offline, Kronos only.",
+    "image": "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/Release/PREVIEW.png",
+    "files": [
+        {
+            "name": "mod.json",
+            "size": 394,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mod.json"
+            ]
+        },
+        {
+            "name": "scripts/mister_peeks_extra_gums.gsc",
+            "size": 30389,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/Release/mister_peeks_extra_gums.gsc"
+            ]
+        },
+        {
+            "name": "scripts/mister_peeks_gumballs.gsc",
+            "size": 1880,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mister_peeks_gumballs.gsc"
+            ]
+        },
+        {
+            "name": "scripts/mister_peeks_purchases.gsc",
+            "size": 11282,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mister_peeks_purchases.gsc"
+            ]
+        },
+        {
+            "name": "lua/mister_peeks_gumballs_post.lua",
+            "size": 105201,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mister_peeks_gumballs_post.lua"
+            ]
+        },
+        {
+            "name": "images/mpg_boost.png",
+            "size": 56072,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_boost.png"
+            ]
+        },
+        {
+            "name": "images/mpg_double.png",
+            "size": 54584,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_double.png"
+            ]
+        },
+        {
+            "name": "images/mpg_factory_bg.png",
+            "size": 295003,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_factory_bg.png"
+            ]
+        },
+        {
+            "name": "images/mpg_factory_front.png",
+            "size": 46412,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_factory_front.png"
+            ]
+        },
+        {
+            "name": "images/mpg_glow.png",
+            "size": 21419,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_glow.png"
+            ]
+        },
+        {
+            "name": "images/mpg_gum_alchemy.png",
+            "size": 106575,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_gum_alchemy.png"
+            ]
+        },
+        {
+            "name": "images/mpg_gum_bullet.png",
+            "size": 112625,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_gum_bullet.png"
+            ]
+        },
+        {
+            "name": "images/mpg_gum_credit.png",
+            "size": 108417,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_gum_credit.png"
+            ]
+        },
+        {
+            "name": "images/mpg_gum_drama.png",
+            "size": 87659,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_gum_drama.png"
+            ]
+        },
+        {
+            "name": "images/mpg_gum_flay.png",
+            "size": 86860,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_gum_flay.png"
+            ]
+        },
+        {
+            "name": "images/mpg_gum_shopping.png",
+            "size": 104345,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_gum_shopping.png"
+            ]
+        },
+        {
+            "name": "images/mpg_gum_walking.png",
+            "size": 129082,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_gum_walking.png"
+            ]
+        },
+        {
+            "name": "images/mpg_vat_off.png",
+            "size": 42183,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_vat_off.png"
+            ]
+        },
+        {
+            "name": "images/mpg_vat_on.png",
+            "size": 104014,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_vat_on.png"
+            ]
+        },
+        {
+            "name": "images/mpg_vial.png",
+            "size": 49948,
+            "hash": "",
+            "urls": [
+                "https://github.com/shammay1231/mister_peeks_gumballs/releases/download/Release/mpg_vial.png"
             ]
         }
     ]
