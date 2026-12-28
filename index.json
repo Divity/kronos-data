@@ -18952,6 +18952,161 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "redje_livesplit_bo7",
+            "type": "script",
+            "name": "Livesplit BO7 by Redouan B",
+            "author": "Redouan B",
+            "version": "2.0",
+            "description": "In-game speedrun timer with automatic splits, personal bests and a ghost for BO7 Zombies. Easter Egg, Pack-a-Punch, rounds and the Rex Infernus Boss Rush, in real time or game time. Shows every active mod at the start of a run. RNG is on REAL by default; RNG: PATCHED is for practice and shows in red. Turn OFF the old \"Livesplit BO7\" first. Loading screen looks endless the first time? This does not happen to everyone and only once: press F8, then Quit to Desktop and start the game again.",
+            "image": "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/preview.png",
+            "files": [
+                {
+                    "name": "lua/livesplit_split_zm_sat_firefly_post.lua",
+                    "size": 395,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/livesplit_split_zm_sat_firefly_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_hornet_post.lua",
+                    "size": 383,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/livesplit_split_zm_sat_hornet_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_locust_post.lua",
+                    "size": 471,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/livesplit_split_zm_sat_locust_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_mantis_post.lua",
+                    "size": 442,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/livesplit_split_zm_sat_mantis_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_ruby_post.lua",
+                    "size": 386,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/livesplit_split_zm_sat_ruby_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_scarab_br_post.lua",
+                    "size": 402,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/livesplit_split_zm_sat_scarab_br_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_scarab_post.lua",
+                    "size": 399,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/livesplit_split_zm_sat_scarab_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/redje_livesplit_post.lua",
+                    "size": 74665,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit_post.lua"
+                    ]
+                },
+                {
+                    "name": "mod.json",
+                    "size": 94,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/redje_livesplit.gsc",
+                    "size": 95423,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/redje_livesplit_ashes.gsc",
+                    "size": 9963,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit_ashes.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/redje_livesplit_astra.gsc",
+                    "size": 24151,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit_astra.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/redje_livesplit_glocke.gsc",
+                    "size": 6076,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit_glocke.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/redje_livesplit_kowakujo.gsc",
+                    "size": 18257,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit_kowakujo.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/redje_livesplit_mantis.gsc",
+                    "size": 27149,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit_mantis.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/redje_livesplit_rampage.gsc",
+                    "size": 6225,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit_rampage.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/redje_livesplit_rex.gsc",
+                    "size": 2060,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit_rex.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/redje_livesplit_totenreich.gsc",
+                    "size": 23310,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/redouan789/Livesplit-BO7/releases/download/v2.0/redje_livesplit_totenreich.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
