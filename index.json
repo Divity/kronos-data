@@ -31891,16 +31891,16 @@
             "type": "script",
             "name": "Wonder Weapons Anywhere",
             "author": "Lemad2",
-            "version": "2.2",
+            "version": "2.4.1",
             "description": "Makes the special attacks of the LGM-1, Necrofluid Gauntlet, Sundergat, Jotunn Star, Warden's Blight and Nekomancer work on Zombies maps where they normally can't be obtained, and adds the Sundergat to Zombies loadouts. Some effects are close stand-ins for ones that only ship with a weapon's home map.",
-            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.2/preview.png",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.4.1/preview.png",
             "files": [
                 {
                     "name": "mod.json",
-                    "size": 87,
+                    "size": 91,
                     "hash": "",
                     "urls": [
-                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.2/mod.json"
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.4.1/mod.json"
                     ]
                 },
                 {
@@ -31908,15 +31908,15 @@
                     "size": 6423,
                     "hash": "",
                     "urls": [
-                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.2/zm_wonder_anywhere_post.lua"
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.4.1/zm_wonder_anywhere_post.lua"
                     ]
                 },
                 {
                     "name": "scripts/zm_wonder_anywhere.gsc",
-                    "size": 79194,
+                    "size": 97888,
                     "hash": "",
                     "urls": [
-                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.2/zm_wonder_anywhere.gsc"
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.4.1/zm_wonder_anywhere.gsc"
                     ]
                 }
             ]
