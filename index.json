@@ -31788,6 +31788,103 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "golden_armor_gettin",
+            "type": "script",
+            "name": "Golden Armor Gettin'",
+            "author": "Lemad2",
+            "version": "1.1",
+            "description": "The Armor Gettin' GobbleGum gives you Golden Armor instead of 3 armor plates. Its in-game description is updated to match.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/golden_armor_gettin-v1.1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 85,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/golden_armor_gettin-v1.1/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_golden_armor_gettin_post.lua",
+                    "size": 6404,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/golden_armor_gettin-v1.1/zm_golden_armor_gettin_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_golden_armor_gettin.gsc",
+                    "size": 2073,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/golden_armor_gettin-v1.1/zm_golden_armor_gettin.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "no_gum_cooldown",
+            "type": "script",
+            "name": "No Gum Cooldown",
+            "author": "Lemad2",
+            "version": "1.0",
+            "description": "Removes the 5 second wait between GobbleGums, so you can use the next one right away.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/no_gum_cooldown-v1.0/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 80,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/no_gum_cooldown-v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_no_gum_cooldown.gsc",
+                    "size": 1521,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/no_gum_cooldown-v1.0/zm_no_gum_cooldown.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "ultra_weapon_gums",
+            "type": "script",
+            "name": "Ultra Weapon Gums",
+            "author": "Lemad2",
+            "version": "1.3",
+            "description": "Hidden Power raises your held weapon to Ultra rarity, and Fully Packed takes it to Pack-a-Punch level 4. Their in-game descriptions are updated to match.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/ultra_weapon_gums-v1.3/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 82,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/ultra_weapon_gums-v1.3/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_ultra_weapon_gums_post.lua",
+                    "size": 6632,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/ultra_weapon_gums-v1.3/zm_ultra_weapon_gums_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_ultra_weapon_gums.gsc",
+                    "size": 7987,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/ultra_weapon_gums-v1.3/zm_ultra_weapon_gums.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
