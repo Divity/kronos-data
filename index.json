@@ -31788,6 +31788,633 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "cursed_vanilla_plus",
+            "type": "script",
+            "name": "Cursed Vanilla Plus",
+            "author": "AmazzingKappa (PanosK-Dev2001)",
+            "version": "1.0",
+            "description": "Cursed with your own loadout and armor you buy from level 1, plus improved gameplay, menus and HUD, and fixes.\n\nGAMEPLAY: Pistol and melee selection, Wonder Weapons and ultra legacy weapons (Carry Forward) in the box, Smoke Grenade, power-up GobbleGums, Zombie Builds on dropped weapons, Der Wunderfizz, equipment drops, ammo prices, Rogue Run upgrades.\n\nMENUS AND HUD: New lobby, BO7 and BO6 tabs, operators, camos, Intel, new compass, ammo in the weapon circle, CVP OPTIONS.\n\nFIXES: For Black Ops 7 and the Kronos client.\n\nEverything one by one: see the release notes.",
+            "image": "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_cover.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 728,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus.gsc",
+                    "size": 8015,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_ammo_crate_prices.gsc",
+                    "size": 4741,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_ammo_crate_prices.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_armor_hide_hud_plates.gsc",
+                    "size": 2117,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_hide_hud_plates.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_armor_main.gsc",
+                    "size": 4029,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_main.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_armor_no_starting_vest.gsc",
+                    "size": 4853,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_no_starting_vest.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_armor_old_saves.gsc",
+                    "size": 3435,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_old_saves.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_armor_players_vest_check.gsc",
+                    "size": 1626,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_players_vest_check.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_armor_prices.gsc",
+                    "size": 2912,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_prices.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_armor_wallbuy_chalk_colors.gsc",
+                    "size": 5479,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_wallbuy_chalk_colors.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_armor_wallbuy_title.gsc",
+                    "size": 3668,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_wallbuy_title.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_armor_wallbuys.gsc",
+                    "size": 2789,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_wallbuys.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_bo6_zombie_build_reticles.gsc",
+                    "size": 13854,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_bo6_zombie_build_reticles.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_debug_log_game.gsc",
+                    "size": 5512,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_debug_log_game.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_game_mode_rules.gsc",
+                    "size": 6066,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_game_mode_rules.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_gobblegum_power_up_drops.gsc",
+                    "size": 7522,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_gobblegum_power_up_drops.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_hud_switches.gsc",
+                    "size": 3460,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_hud_switches.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_intel_remove_from_maps.gsc",
+                    "size": 2741,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_intel_remove_from_maps.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_melee_critical_kill_essence.gsc",
+                    "size": 12814,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_melee_critical_kill_essence.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_mister_peeks_mayhem_enabled.gsc",
+                    "size": 862,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_mister_peeks_mayhem_enabled.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_mystery_box_drop_zombie_builds.gsc",
+                    "size": 4256,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_mystery_box_drop_zombie_builds.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_mystery_box_standard_weapons.gsc",
+                    "size": 2476,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_mystery_box_standard_weapons.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_mystery_box_ultra_guns.gsc",
+                    "size": 36539,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_mystery_box_ultra_guns.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_mystery_box_wonder_weapons.gsc",
+                    "size": 8609,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_mystery_box_wonder_weapons.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_pack_a_punch_mayhem_fixes.gsc",
+                    "size": 9307,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_pack_a_punch_mayhem_fixes.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_paradox_junction_wonder_weapon_quest.gsc",
+                    "size": 13886,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_paradox_junction_wonder_weapon_quest.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_rogue_run_all_upgrades.gsc",
+                    "size": 6388,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_rogue_run_all_upgrades.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_rogue_run_disable_perk_machines.gsc",
+                    "size": 10203,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_rogue_run_disable_perk_machines.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_rogue_run_power_on.gsc",
+                    "size": 7515,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_rogue_run_power_on.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_settings.gsc",
+                    "size": 6093,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_settings.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_smoke_grenade_drops.gsc",
+                    "size": 3686,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_smoke_grenade_drops.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_smoke_grenade_medal.gsc",
+                    "size": 2492,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_smoke_grenade_medal.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_smoke_grenade_workbench.gsc",
+                    "size": 4542,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_smoke_grenade_workbench.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_starting_lethal_and_tactical.gsc",
+                    "size": 3476,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_starting_lethal_and_tactical.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_starting_pistol_and_melee.gsc",
+                    "size": 13640,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_starting_pistol_and_melee.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_weapon_pickup_zombie_builds.gsc",
+                    "size": 10722,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_weapon_pickup_zombie_builds.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_wunderfizz_spawn_round.gsc",
+                    "size": 5612,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_wunderfizz_spawn_round.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/cursed_vanilla_plus_zombie_drops.gsc",
+                    "size": 10392,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_zombie_drops.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_ammo_in_weapon_circle_post.lua",
+                    "size": 32385,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_ammo_in_weapon_circle_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_area_name_without_compass_post.lua",
+                    "size": 23213,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_area_name_without_compass_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_armor_level_1_title_post.lua",
+                    "size": 8085,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_armor_level_1_title_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_bo6_zombie_build_camos_and_reticles_post.lua",
+                    "size": 10234,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_bo6_zombie_build_camos_and_reticles_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_boot_into_bo7_post.lua",
+                    "size": 8793,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_boot_into_bo7_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_camo_bo6_tile_post.lua",
+                    "size": 4156,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_camo_bo6_tile_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_camo_category_order_post.lua",
+                    "size": 19116,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_camo_category_order_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_cod_hq_hide_store_and_battle_pass_post.lua",
+                    "size": 1668,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_cod_hq_hide_store_and_battle_pass_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_cod_hq_home_only_games_post.lua",
+                    "size": 7735,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_cod_hq_home_only_games_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_debug_log_menu_post.lua",
+                    "size": 1116,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_debug_log_menu_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_debug_options_page_post.lua",
+                    "size": 11980,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_debug_options_page_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_gobblegum_hud_fixes_post.lua",
+                    "size": 28094,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_gobblegum_hud_fixes_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_hud_changes_allowed_post.lua",
+                    "size": 4364,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_hud_changes_allowed_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_intel_unlocked_in_menus_post.lua",
+                    "size": 6239,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_intel_unlocked_in_menus_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_loadout_unlock_slots_post.lua",
+                    "size": 21224,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_loadout_unlock_slots_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_lobby_button_list_post.lua",
+                    "size": 28642,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_lobby_button_list_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_lobby_challenges_panel_post.lua",
+                    "size": 13173,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_lobby_challenges_panel_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_lobby_cvp_options_post.lua",
+                    "size": 30448,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_lobby_cvp_options_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_lobby_player_card_post.lua",
+                    "size": 12451,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_lobby_player_card_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_loot_outline_rarity_colors_post.lua",
+                    "size": 7869,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_loot_outline_rarity_colors_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_map_rewards_box_post.lua",
+                    "size": 13235,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_map_rewards_box_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_map_selection_order_post.lua",
+                    "size": 6787,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_map_selection_order_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_menu_fixes_loader_post.lua",
+                    "size": 9635,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_menu_fixes_loader_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_menu_hide_parts_post.lua",
+                    "size": 12650,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_menu_hide_parts_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_mission_tracker_hide_when_off_post.lua",
+                    "size": 8963,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_mission_tracker_hide_when_off_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_operator_backgrounds_post.lua",
+                    "size": 6151,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_operator_backgrounds_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_operator_order_post.lua",
+                    "size": 19992,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_operator_order_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_operator_tabs_post.lua",
+                    "size": 24455,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_operator_tabs_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_score_feed_original_post.lua",
+                    "size": 2887,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_score_feed_original_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_self_revive_icon_on_portrait_post.lua",
+                    "size": 19021,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_self_revive_icon_on_portrait_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_smoke_grenade_loadout_post.lua",
+                    "size": 6218,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_smoke_grenade_loadout_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_smoke_grenade_medal_tile_post.lua",
+                    "size": 4480,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_smoke_grenade_medal_tile_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_smoke_grenade_workbench_tile_post.lua",
+                    "size": 4321,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_smoke_grenade_workbench_tile_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_tactical_order_post.lua",
+                    "size": 1712,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_tactical_order_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_ultra_gun_names_post.lua",
+                    "size": 16078,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_ultra_gun_names_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_weapon_numeral_brightness_post.lua",
+                    "size": 10060,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_weapon_numeral_brightness_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/cursed_vanilla_plus_weapon_tabs_post.lua",
+                    "size": 36831,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cursed_vanilla_plus_weapon_tabs_post.lua"
+                    ]
+                },
+                {
+                    "name": "images/cvp_tab_bo6.png",
+                    "size": 26874,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cvp_tab_bo6.png"
+                    ]
+                },
+                {
+                    "name": "images/cvp_tab_bo7.png",
+                    "size": 25980,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/PanosK-Dev2001/kronos-bo7-cursed-vanilla-plus-mod/releases/download/v1.0/cvp_tab_bo7.png"
+                    ]
+                }
+            ]
         }
     ]
 }
