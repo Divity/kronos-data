@@ -31885,6 +31885,103 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "wonder_anywhere",
+            "type": "script",
+            "name": "Wonder Weapons Anywhere",
+            "author": "Lemad2",
+            "version": "2.2",
+            "description": "Makes the special attacks of the LGM-1, Necrofluid Gauntlet, Sundergat, Jotunn Star, Warden's Blight and Nekomancer work on Zombies maps where they normally can't be obtained, and adds the Sundergat to Zombies loadouts. Some effects are close stand-ins for ones that only ship with a weapon's home map.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.2/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 87,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.2/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_wonder_anywhere_post.lua",
+                    "size": 6423,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.2/zm_wonder_anywhere_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_wonder_anywhere.gsc",
+                    "size": 79194,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.2/zm_wonder_anywhere.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "add_second_gun",
+            "type": "script",
+            "name": "Two Primaries",
+            "author": "Lemad2",
+            "version": "1.3",
+            "description": "Lets you put a second gun, including a wonder weapon, in the Melee slot of a Zombies loadout. In the match it becomes a normal second weapon, and the melee button uses a knife.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/add_second_gun-v1.3/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 78,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/add_second_gun-v1.3/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_add_second_gun_post.lua",
+                    "size": 10027,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/add_second_gun-v1.3/zm_add_second_gun_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_add_second_gun.gsc",
+                    "size": 8378,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/add_second_gun-v1.3/zm_add_second_gun.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "wunderfizz_eternal_upgrade",
+            "type": "script",
+            "name": "Wunderfizz Eternal Upgrade",
+            "author": "Lemad2",
+            "version": "1.3",
+            "description": "Once your perk slots are full, Wunderfizz machines turn a random perk you own into an eternal one for 5,000 Essence.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wunderfizz_eternal_upgrade-v1.3/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 91,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wunderfizz_eternal_upgrade-v1.3/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_wunderfizz_eternal.gsc",
+                    "size": 10063,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wunderfizz_eternal_upgrade-v1.3/zm_wunderfizz_eternal.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
