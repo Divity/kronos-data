@@ -31788,6 +31788,200 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "golden_armor_gettin",
+            "type": "script",
+            "name": "Golden Armor Gettin'",
+            "author": "Lemad2",
+            "version": "1.1",
+            "description": "The Armor Gettin' GobbleGum gives you Golden Armor instead of 3 armor plates. Its in-game description is updated to match.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/golden_armor_gettin-v1.1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 85,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/golden_armor_gettin-v1.1/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_golden_armor_gettin_post.lua",
+                    "size": 6404,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/golden_armor_gettin-v1.1/zm_golden_armor_gettin_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_golden_armor_gettin.gsc",
+                    "size": 2073,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/golden_armor_gettin-v1.1/zm_golden_armor_gettin.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "no_gum_cooldown",
+            "type": "script",
+            "name": "No Gum Cooldown",
+            "author": "Lemad2",
+            "version": "1.0",
+            "description": "Removes the 5 second wait between GobbleGums, so you can use the next one right away.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/no_gum_cooldown-v1.0/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 80,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/no_gum_cooldown-v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_no_gum_cooldown.gsc",
+                    "size": 1521,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/no_gum_cooldown-v1.0/zm_no_gum_cooldown.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "ultra_weapon_gums",
+            "type": "script",
+            "name": "Ultra Weapon Gums",
+            "author": "Lemad2",
+            "version": "1.3",
+            "description": "Hidden Power raises your held weapon to Ultra rarity, and Fully Packed takes it to Pack-a-Punch level 4. Their in-game descriptions are updated to match.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/ultra_weapon_gums-v1.3/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 82,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/ultra_weapon_gums-v1.3/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_ultra_weapon_gums_post.lua",
+                    "size": 6632,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/ultra_weapon_gums-v1.3/zm_ultra_weapon_gums_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_ultra_weapon_gums.gsc",
+                    "size": 7987,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/ultra_weapon_gums-v1.3/zm_ultra_weapon_gums.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "wonder_anywhere",
+            "type": "script",
+            "name": "Wonder Weapons Anywhere",
+            "author": "Lemad2",
+            "version": "2.4.1",
+            "description": "Makes the special attacks of the LGM-1, Necrofluid Gauntlet, Sundergat, Jotunn Star, Warden's Blight and Nekomancer work on Zombies maps where they normally can't be obtained, and adds the Sundergat to Zombies loadouts. Some effects are close stand-ins for ones that only ship with a weapon's home map.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.4.1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 91,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.4.1/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_wonder_anywhere_post.lua",
+                    "size": 6423,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.4.1/zm_wonder_anywhere_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_wonder_anywhere.gsc",
+                    "size": 97888,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wonder_anywhere-v2.4.1/zm_wonder_anywhere.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "add_second_gun",
+            "type": "script",
+            "name": "Two Primaries",
+            "author": "Lemad2",
+            "version": "1.3",
+            "description": "Lets you put a second gun, including a wonder weapon, in the Melee slot of a Zombies loadout. In the match it becomes a normal second weapon, and the melee button uses a knife.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/add_second_gun-v1.3/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 78,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/add_second_gun-v1.3/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/zm_add_second_gun_post.lua",
+                    "size": 10027,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/add_second_gun-v1.3/zm_add_second_gun_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_add_second_gun.gsc",
+                    "size": 8378,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/add_second_gun-v1.3/zm_add_second_gun.gsc"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "wunderfizz_eternal_upgrade",
+            "type": "script",
+            "name": "Wunderfizz Eternal Upgrade",
+            "author": "Lemad2",
+            "version": "1.3",
+            "description": "Once your perk slots are full, Wunderfizz machines turn a random perk you own into an eternal one for 5,000 Essence.",
+            "image": "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wunderfizz_eternal_upgrade-v1.3/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 91,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wunderfizz_eternal_upgrade-v1.3/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_wunderfizz_eternal.gsc",
+                    "size": 10063,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Lemad2/bo7-kronos-mods/releases/download/wunderfizz_eternal_upgrade-v1.3/zm_wunderfizz_eternal.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
