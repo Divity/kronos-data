@@ -31788,6 +31788,33 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "bo2_double_tap",
+            "type": "script",
+            "name": "BO2 Double Tap",
+            "author": "NebuIaCore",
+            "version": "1",
+            "description": "Double Tap works as in Black Ops 2: every bullet hits twice for the ammo of one, and guns fire a third faster (stock: a quarter). Shotguns get it on every pellet. The perk's augments still work on top. All Zombies maps.",
+            "image": "https://github.com/NebuIaCore/bo2-double-tap/releases/download/v1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 81,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/NebuIaCore/bo2-double-tap/releases/download/v1/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_bo2_double_tap.gsc",
+                    "size": 13081,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/NebuIaCore/bo2-double-tap/releases/download/v1/zm_bo2_double_tap.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
