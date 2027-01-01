@@ -31788,6 +31788,73 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "classic_zm",
+            "type": "script",
+            "name": "Classic Zombie Experience",
+            "author": "MizugakiIsla",
+            "version": "0.1",
+            "description": "A Black Ops III-inspired take on round-based BO7 Zombies. Start with a 1911 and 500 Essence, craft a back shield, and play with reworked perks, loot and Pack-a-Punch.",
+            "image": "https://github.com/pujiangxian88888888/BO7-Classic-Zombie_Experience/releases/download/V0.1/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 90,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/pujiangxian88888888/BO7-Classic-Zombie_Experience/releases/download/V0.1/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/classic_zm_core.gsc",
+                    "size": 408679,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/pujiangxian88888888/BO7-Classic-Zombie_Experience/releases/download/V0.1/classic_zm_core.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/classic_crafting_post.lua",
+                    "size": 5427,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/pujiangxian88888888/BO7-Classic-Zombie_Experience/releases/download/V0.1/classic_crafting_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/classic_perk_hud_post.lua",
+                    "size": 24346,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/pujiangxian88888888/BO7-Classic-Zombie_Experience/releases/download/V0.1/classic_perk_hud_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/classic_vulture_icons_post.lua",
+                    "size": 15664,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/pujiangxian88888888/BO7-Classic-Zombie_Experience/releases/download/V0.1/classic_vulture_icons_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/classic_widows_hud_post.lua",
+                    "size": 9482,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/pujiangxian88888888/BO7-Classic-Zombie_Experience/releases/download/V0.1/classic_widows_hud_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/classic_wunderfizz_post.lua",
+                    "size": 8222,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/pujiangxian88888888/BO7-Classic-Zombie_Experience/releases/download/V0.1/classic_wunderfizz_post.lua"
+                    ]
+                }
+            ]
         }
     ]
 }
