@@ -31788,6 +31788,105 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "citadel_67",
+            "type": "script",
+            "name": "Citadel Spawn",
+            "author": "DellxCell",
+            "version": "1.2",
+            "description": "The Citadel has fallen, and the dead have claimed its square. How long can you last? Spin the box, pack your weapon and pray the next round isn't Vermin.",
+            "image": "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 249,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/mod.json"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_citadel_67.gsc",
+                    "size": 184887,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/zm_citadel_67.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/zm_citadel_67_loading_post.lua",
+                    "size": 15400,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/zm_citadel_67_loading_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_citadel_67_post.lua",
+                    "size": 46776,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/zm_citadel_67_post.lua"
+                    ]
+                },
+                {
+                    "name": "images/sms_citadel_67_card.png",
+                    "size": 1734655,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/sms_citadel_67_card.png"
+                    ]
+                },
+                {
+                    "name": "images/sms_citadel_67_loading_1.png",
+                    "size": 5073316,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/sms_citadel_67_loading_1.png"
+                    ]
+                },
+                {
+                    "name": "images/sms_citadel_67_loading_2.png",
+                    "size": 5777467,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/sms_citadel_67_loading_2.png"
+                    ]
+                },
+                {
+                    "name": "images/sms_citadel_67_loading_3.png",
+                    "size": 4562540,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/sms_citadel_67_loading_3.png"
+                    ]
+                },
+                {
+                    "name": "images/sms_citadel_67_loading_4.png",
+                    "size": 4492110,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/sms_citadel_67_loading_4.png"
+                    ]
+                },
+                {
+                    "name": "images/sms_citadel_67_loading_5.png",
+                    "size": 4343752,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/sms_citadel_67_loading_5.png"
+                    ]
+                },
+                {
+                    "name": "images/sms_citadel_67_save.png",
+                    "size": 78140,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Citadel-Spawn/releases/download/v1.2/sms_citadel_67_save.png"
+                    ]
+                }
+            ]
         }
     ]
 }
